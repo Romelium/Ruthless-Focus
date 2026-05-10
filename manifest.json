@@ -1,0 +1,54 @@
+{
+  "manifest_version": 3,
+  "name": "Ruthless Focus",
+  "version": "4.0",
+  "description": "Ruthlessly blocks distracting websites, plays a classic 'filthy animal' warning, and forcefully closes the tab to keep you on track.",
+  
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+
+  "permissions": [
+    "storage",
+    "offscreen"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "ruthless_focus@romelium.cc",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["overlay.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "background": {
+    "scripts": ["background.js"],
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Ruthless Focus",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked.gif", "blocked.mp3"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
