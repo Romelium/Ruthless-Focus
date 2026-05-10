@@ -47,7 +47,7 @@
   },
   "web_accessible_resources": [
     {
-      "resources": ["blocked.gif", "blocked.mp3"],
+      "resources": ["blocked.gif", "blocked.mp3", "block.txt"],
       "matches": ["<all_urls>"]
     }
   ]
