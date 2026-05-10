@@ -373,7 +373,6 @@
 00ffice354.weebly.com
 00ficee435.weebly.com
 00fun.com
-00fun.com #[Tracking.Cookie]
 00game.net
 00go.com
 00griel-bdvenline.pages.dev
@@ -3810,7 +3809,7 @@
 123gayporn.com
 123gaytube.com
 123go.com
-123greetings.com # contains one link to distributor of adware or spyware
+123greetings.com
 123hala.com
 123helpme.com
 123hentai.com
@@ -4597,7 +4596,7 @@
 146745-coinbase.com
 146754-coinbase.com
 147040e2fd1fa7e1736343b5d3bd6c9650779f8124960d83bca2c91cf1.pages.dev
-14713804a.l2m.net #[Tracking.Cookie]
+14713804a.l2m.net
 147174680449415800.weebly.com
 147839f8.click
 148.xg4ken.com
@@ -13192,7 +13191,7 @@
 302068775549273773.weebly.com
 3022566-dot-oaao-274308.uc.r.appspot.com
 302396f6ae.com
-30280827a.l2m.net #[WebBug]
+30280827a.l2m.net
 3029388g910.cfd
 302br.net
 302interactive.com
@@ -14315,7 +14314,7 @@
 36a7b00c00.com
 36b.com
 36bd0d2ae3.caf44f3d39.com
-36c4.net # redirect to go.trafficrouter.io
+36c4.net
 36c96a11.demmoo-5p7.pages.dev
 36chambersofsex.tumblr.com
 36d6-d23299-d22do1-32x1.weebly.com
@@ -14508,7 +14507,7 @@
 3867.zzstzg.com
 386kingbetting.com
 386yu.com
-38707-223419.link.iwanttodeliver.com #[xvideos.com]
+38707-223419.link.iwanttodeliver.com
 38710f41e0.9334fb3562.com
 3873hiawatha.tumblr.com
 387431298338020-dot-wetransfer-auth-file-343.appspot.com
@@ -34346,7 +34345,6 @@ ac-xxxxxxx.fr
 ac.4wank.com
 ac.adpia.vn
 ac.ajur.info
-ac.ajur.info #[WebBug]
 ac.art456.com
 ac.atpanel.com
 ac.babsrv.com
@@ -34380,7 +34378,7 @@ ac.ybinst2.ec.yimg.com
 ac.ybinst3.ec.yimg.com
 ac.ybinst4.ec.yimg.com
 ac.ybinst5.ec.yimg.com
-ac.ybinst6.ec.yimg.com #[WebBug]
+ac.ybinst6.ec.yimg.com
 ac.ybinst7.ec.yimg.com
 ac.ybinst8.ec.yimg.com
 ac.ybinst9.ec.yimg.com
@@ -36845,7 +36843,6 @@ active-toys.com
 active-vacation-155914.framer.app
 active-wives.tumblr.com
 active.cache.el-mundo.net
-active.cache.el-mundo.net #[Omniture]
 active.com.102.122.2o7.net
 active.hit.stat24.com
 active.sangfor.com
@@ -38112,7 +38109,6 @@ ad-review-hub-6gc.pages.dev
 ad-review-hub.pages.dev
 ad-review-unit.pages.dev
 ad-rotator.com
-ad-rotator.com #[adspeed.com]
 ad-safety-office.pages.dev
 ad-scan-center-9mt.pages.dev
 ad-scan-center.pages.dev
@@ -38306,7 +38302,7 @@ ad.adkova.com
 ad.admamba.com
 ad.admine.co.kr
 ad.admitad.com
-ad.adnet.biz #[Tracking.Cookie]
+ad.adnet.biz
 ad.adnet.de
 ad.adnetwork.com.br
 ad.adnetwork.net
@@ -38476,7 +38472,6 @@ ad.dc2.adtech.de
 ad.ddestiny.ru
 ad.ddo.jp
 ad.de.doubleclick.net
-ad.de.doubleclick.net #[Tracking.Cookie]
 ad.dedecms.com
 ad.dedicatedmedia.com
 ad.deepthought.industries
@@ -38680,7 +38675,7 @@ ad.jokeroo.com
 ad.jorte.com
 ad.jorudan.co.jp
 ad.jp.ap.valu.com
-ad.jp.ap.valuecommerce.com #[WebBug]
+ad.jp.ap.valuecommerce.com
 ad.jp.doubleclick.net
 ad.jugem.jp
 ad.juksy.com
@@ -39082,7 +39077,6 @@ ad.xrea.com
 ad.xunkids.com
 ad.xxam.org
 ad.yadro.ru
-ad.yadro.ru #[Tracking.Cookie]
 ad.yahoo.com
 ad.yam.com.tw
 ad.yemeksepeti.com
@@ -40456,7 +40450,6 @@ addfollow.info
 addfreecounter.com
 addfreeporn.com
 addfreestats.com
-addfreestats.com #[WebBug]
 addfriends.com
 addfunny.com
 addgayskype.tumblr.com
@@ -40874,7 +40867,7 @@ adelleywillette.pages.dev
 adellmillers.blogspot.com
 adelmotherhood.com
 adelocasia.store
-adelogs.adobe.com #See http://www.theregister.co.uk/2014/10/07/adobe_digital_editions_4_caught_snooping_into_ebook_collections_of_users/
+adelogs.adobe.com
 adelphi-research.com
 adelphic-partners.tremorhub.com
 adelrestaurant.com
@@ -41351,7 +41344,6 @@ adinte.jp
 adintelligence.net
 adinterax.cnet.com.edgesuite.net
 adinterax.com
-adinterax.com #[Tracking.Cookie]
 adintl.cn
 adioni.ru
 adionna.blogspot.com
@@ -41609,7 +41601,6 @@ adlockscreen.goforandroid.com
 adlocus.com
 adlog.com
 adlog.com.com
-adlog.com.com # Used by Ziff Davis to serve
 adlog.flurry.com
 adlog.foxitcloud.com
 adlog.ifood.tv
@@ -42564,7 +42555,7 @@ adoproperly.com
 adopsboost.com
 adopt.euroclick.com
 adopt.precisead.com
-adopt.specificclick.net #[Tracking.Cookie]
+adopt.specificclick.net
 adoptabomb.blogspot.com
 adoptabunnyrabbit.com
 adoptbeggarly.com
@@ -43407,7 +43398,7 @@ ads.adverline.com
 ads.advertise.net
 ads.advertisespace.com
 ads.adviad.com
-ads.adviva.net #[Tracking.Cookie]
+ads.adviva.net
 ads.adworldnetwork.com
 ads.adxadserv.com
 ads.adxpansion.com
@@ -43663,7 +43654,7 @@ ads.comeon.com
 ads.comperia.pl
 ads.comunidades.net
 ads.consumeraffairs.com
-ads.contactmusic.com #[AdvertPro]
+ads.contactmusic.com
 ads.contentabc.com
 ads.contextweb.com
 ads.contrasoft.dk
@@ -43759,7 +43750,7 @@ ads.ebc.li
 ads.eccentrix.com
 ads.ecircles.com
 ads.economist.com
-ads.ecrush.com #[AdvertPro]
+ads.ecrush.com
 ads.edadeal.ru
 ads.edbindex.dk
 ads.egrana.com.br
@@ -43981,7 +43972,6 @@ ads.idgworldexpo.com
 ads.idiscountmall.net
 ads.idividi.com.mk
 ads.ign.com
-ads.ign.com #[Tracking.Cookie]
 ads.ignimgs.com
 ads.iknowthatgirl.com
 ads.illuminatednation.com
@@ -44042,7 +44032,7 @@ ads.joemonster.org
 ads.jokaroo.com
 ads.jordmorsiri.no
 ads.jossip.com
-ads.jpost.com #[RealMedia]
+ads.jpost.com
 ads.juicyads.com
 ads.justhungry.com
 ads.justpremium.com
@@ -44370,7 +44360,6 @@ ads.pricescan.com
 ads.priel.co.kr
 ads.printscr.com
 ads.prisacom.com
-ads.prisacom.com #[RealMedia]
 ads.privacy.qq.com
 ads.privatefeeds.com
 ads.pro-market.net
@@ -44400,7 +44389,7 @@ ads.quoka.de
 ads.racunalniske-novice.com
 ads.radio1.lv
 ads.raidrive.com
-ads.rampidads.com #[Tracking.Cookie]
+ads.rampidads.com
 ads.ramsalt.com
 ads.ratemyprofessors.com
 ads.rcgroups.com
@@ -44639,7 +44628,7 @@ ads.tremorhub.com
 ads.trendolend.mk
 ads.trinitymirror.co.uk
 ads.tripican.com
-ads.tripod.com #[Tracking.Cookie]
+ads.tripod.com
 ads.tripod.lycos.co.uk
 ads.tripod.lycos.de
 ads.tripod.lycos.es
@@ -45520,7 +45509,7 @@ adserver.seniorfriendfinder.com
 adserver.sextracker.com
 adserver.shadow.snapads.com
 adserver.sharewareonline.com
-adserver.sitesense.com #[Parking Service]
+adserver.sitesense.com
 adserver.sl.kharkov.ua
 adserver.smashtv.com
 adserver.smgfiles.com
@@ -45852,7 +45841,7 @@ adsrv.advanced-television.tv
 adsrv.bangbros.com
 adsrv.deviantart.com
 adsrv.dispatch.com
-adsrv.ea.com #[affects Battlefield]
+adsrv.ea.com
 adsrv.eacdn.com
 adsrv.fashion.bg
 adsrv.hpg.com.br
@@ -46048,7 +46037,7 @@ adtechus.com
 adtechvideo.s3.amazonaws.com
 adtegrity.com
 adtegrity.net
-adtegrity.spinbox.net #[Tracking.Cookie]
+adtegrity.spinbox.net
 adtekmedia.com
 adtelier.pl
 adtelligent.com
@@ -49637,7 +49626,6 @@ adultfriendfinder.co.nz
 adultfriendfinder.co.uk
 adultfriendfinder.co.za
 adultfriendfinder.com
-adultfriendfinder.com #[Tracking.Cookie]
 adultfriendfinder.com.au
 adultfriendfinder.com.com
 adultfriendfinder.com.sg
@@ -53658,7 +53646,7 @@ adv.lampsplus.com
 adv.letitbit.net
 adv.livelog.biz
 adv.mangoadv.com
-adv.medscape.com #[ads.webmd.com]
+adv.medscape.com
 adv.merlin.co.il
 adv.mobsmart.net
 adv.mpvc.it
@@ -53677,7 +53665,6 @@ adv.rocks
 adv.sec.intl.miui.com
 adv.sec.miui.com
 adv.sexcounter.com
-adv.sexcounter.com #[Tracking.Cookie]
 adv.starozagorci.com
 adv.strategy.it
 adv.thuvienphapluat.vn
@@ -68134,7 +68121,7 @@ allhottwinks.com
 allhotwebcam.com
 allhousewifegals.com
 allhousewivesporn.com
-allhqpics.com # Facebook trojan
+allhqpics.com
 allhrgroup.com
 allhrteam.com
 allhypefeed.com
@@ -79971,7 +79958,7 @@ ampsoto.com
 ampstore.shop
 amptallnew.info
 amptrack-dailymail-co-uk.cdn.ampproject.org
-amptrack.dailymail.co.uk # tracking
+amptrack.dailymail.co.uk
 ampugi334f.com
 ampunnengnabillah.servebeer.com
 ampussy.com
@@ -82952,7 +82939,7 @@ analytic.imlive.com
 analytic.magland.ir
 analytic.proxyme.link
 analytic.rollout.io
-analytic.spamfighter.com #[Omniture]
+analytic.spamfighter.com
 analytic.thuanbui.me
 analytic.vnanet.vn
 analytic20.detik.com
@@ -83588,7 +83575,6 @@ analytics.sixt.jp
 analytics.sixtmiddleeast.com
 analytics.skyscanner.net
 analytics.slashdotmedia.com
-analytics.slashdotmedia.com #[Piwik.Analytics]
 analytics.sleeknote.com
 analytics.slidesai.io
 analytics.sling.com
@@ -92509,7 +92495,6 @@ api.whizeo.com
 api.widget.zalo.me
 api.wiinvent.tv
 api.wipmania.com
-api.wipmania.com #[affects WorldIP]
 api.wonderpush.com
 api.wootric.com
 api.wootric.com.herokudns.com
@@ -110300,7 +110285,7 @@ atlascrestventures.life
 atlascro-my-sharepoint-online.vercel.app
 atlascrownexss.com
 atlascte.com
-atlasdmt.com #[Tracking.Cookie]
+atlasdmt.com
 atlasearth-api-eus-prod.scm.azurewebsites.net
 atlaseducation.aavalue.com
 atlasescorts.com
@@ -119062,7 +119047,7 @@ b-yingbattery.com
 b.123c.vn
 b.19869.com
 b.6kg7rmgqjomvutgjb6zn8.cyou
-b.6sc.co #[WebBug]
+b.6sc.co
 b.72ckgctit6mngwqbbo2ln.cyou
 b.91boris.com
 b.abnad.net
@@ -119142,7 +119127,6 @@ b.sharethrough.com
 b.siftscience.com
 b.skinstore.com
 b.sli-spark.com
-b.sli-spark.com #[affects pccasegear.com / mwave.com.au]
 b.smartnews.be
 b.smartvideo.youku.com
 b.stats.paypal.com
@@ -127097,7 +127081,7 @@ bank12.ads.dt.mydas.mobi
 bank12.ads.mp.mydas.mobi
 bank13.ads.dt.mydas.mobi
 bank13.ads.mp.mydas.mobi
-bank15.ads.dt.mydas.mobi #[Mobile.Advertising]
+bank15.ads.dt.mydas.mobi
 bank15.ads.mp.mydas.mobi
 bank16.ads.dt.mydas.mobi
 bank16.ads.mp.mydas.mobi
@@ -127375,7 +127359,6 @@ banner.finn.no
 banner.finzoom.ro
 banner.freeservers.com
 banner.goldenpalace.com
-banner.goldenpalace.com #[Tracking.Cookie]
 banner.hosteurope.de
 banner.hpmdnetwork.ru
 banner.hugball.com
@@ -127426,7 +127409,7 @@ banner.thadaco.vn
 banner.themediaplanets.com
 banner.thumbplay.com
 banner.titan-dsl.de
-banner.titanpoker.com #[Adware.Casino]
+banner.titanpoker.com
 banner.tp24.it
 banner.trangvangvietnam.com
 banner.ua
@@ -127575,7 +127558,6 @@ banners.nextcard.com
 banners.nostringsattached.com
 banners.outpersonals.com
 banners.outster.com
-banners.outster.com #[Tracking.Cookie]
 banners.passion.com
 banners.payserve.com
 banners.pennyweb.com
@@ -131418,7 +131400,7 @@ bbtopinu76.tumblr.com
 bbtrannies.com
 bbts94.tumblr.com
 bbtumbl2.tumblr.com
-bbtv.blinkx.com #[Trojan.Win32.Agent.wif]
+bbtv.blinkx.com
 bbtvpnqyvdzmq.website
 bbtyup.com
 bbtzlrfuc.com
@@ -136483,7 +136465,7 @@ beacon.carfax.com
 beacon.cdn.qq.com
 beacon.cdnma.com
 beacon.cdnpure.com
-beacon.clickequations.net #[WebBug]
+beacon.clickequations.net
 beacon.coofis.com
 beacon.cracked.com
 beacon.deepintent.com
@@ -136517,7 +136499,6 @@ beacon.riskified.com
 beacon.s-onetag.com
 beacon.samsclub.com
 beacon.scorecardresearch.com
-beacon.scorecardresearch.com #[WebBug]
 beacon.searchlinks.com
 beacon.searchspring.io
 beacon.securestudies.com
@@ -136680,7 +136661,7 @@ beantematrice.over-blog.com
 beantownbottom.tumblr.com
 beantownmaine.com
 beap-bc.yahoo.com
-beap.adx.yahoo.com #[WebBug]
+beap.adx.yahoo.com
 beap.gemini.yahoo.com
 beaparatodos.blogspot.com
 beapornstar.info
@@ -143187,7 +143168,6 @@ best-real-money-casinos.com
 best-romanian-escorts.com
 best-scat-movies.blogspot.com
 best-search.cc
-best-search.cc #spyware
 best-selfie-bikini-lingerie-teen.tumblr.com
 best-series.com
 best-sex-arab.webobo.com
@@ -149814,7 +149794,7 @@ bi.capital
 bi.heyloyalty.com
 bi.live
 bi.manhuaren.com
-bi.medscape.com #[WebBug][affects Medscape app]
+bi.medscape.com
 bi.org
 bi.phncdn.com
 bi.pst.tech
@@ -168652,7 +168632,6 @@ blue9.com
 blue99703.com
 blueadss.com
 blueadvertise.com
-blueadvertise.com #[Google.Diagnostic][2013-01-02]
 blueafu.top
 blueagave325.tumblr.com
 bluealleystudios.com
@@ -178136,8 +178115,8 @@ botcoinld-c.cc
 botcoinld.cc
 botcoinvn.io
 botcomics.com
-botd.wordpress.com #[WebBug]
-botd2.wordpress.com #[WebBug]
+botd.wordpress.com
+botd2.wordpress.com
 botdefender-on.xyz
 botdefender.xyz
 botdefenderonline.xyz
@@ -186945,7 +186924,7 @@ brunetteteendoggystylefuck.blogspot.com
 brunetteteengirl.blogspot.com
 brunettetoblondes.blogspot.com
 brunettexxxvidz.com
-brunga.at # Facebook phishing attempt
+brunga.at
 brunhiltova.info
 bruninha.net
 bruninhafantasias.blogspot.com
@@ -195109,7 +195088,7 @@ by.dou14.com
 by.dyq.cn
 by.essl.optimost.com
 by.optimost.com
-by.uservoice.com #[WebBug]
+by.uservoice.com
 by007.cn
 by1127.com
 by2.uservoice.com
@@ -195910,7 +195889,7 @@ c.4qw.nl
 c.6tuna.com
 c.91wan.com
 c.aaxads.com
-c.abnad.net #[Tracking.Cookie]
+c.abnad.net
 c.actiondesk.com
 c.ad-srv.co
 c.ad6media.fr
@@ -195945,7 +195924,6 @@ c.betrad.com
 c.bidtoolads.com
 c.bigcomics.bid
 c.bigmir.net
-c.bigmir.net #[WebBug]
 c.bing.com
 c.bitprowavesignals.live
 c.blogspot.com
@@ -196056,7 +196034,7 @@ c.mom2fuck.com
 c.mp3gate.ru
 c.mse.360.cn
 c.msn.com.cn
-c.mtro.co #[MetroGuild Widget Tracking]
+c.mtro.co
 c.my.msn.com
 c.mystat-in.net
 c.nl.msn.com
@@ -196248,7 +196226,6 @@ c1.rfihub.net
 c1.smartclick.net
 c1.somalisounds.com
 c1.statcounter.com
-c1.statcounter.com #[Tracking.Cookie]
 c1.teaser-goods.ru
 c1.thecounter.de
 c1.ttcache.com
@@ -196328,7 +196305,7 @@ c2.amazingcounters.com
 c2.cembuyukhanli.com
 c2.clickprotects.com
 c2.gdt.qq.com
-c2.gostats.com #[Tracking.Cookie]
+c2.gostats.com
 c2.gostats.vn
 c2.kemono.su
 c2.l.qq.com
@@ -196338,13 +196315,12 @@ c2.qbk1.com
 c2.rfihub.net
 c2.somalisounds.com
 c2.statcounter.com
-c2.statcounter.com #[WebBug]
 c2.taboola.com
 c2.tentaculos.net
 c2.thecounter.de
 c2.ttcache.com
 c2.xxxcounter.com
-c2.zedo.com #[Tracking.Cookie]
+c2.zedo.com
 c20.statcounter.com
 c20700ec5a.com
 c21.1ka.com
@@ -196621,12 +196597,10 @@ c5whatsappsex.pages.dev
 c6.amazingcounters.com
 c6.cembuyukhanli.com
 c6.edgesuite.net
-c6.edgesuite.net #[RealMedia]
 c6.friok.com
 c6.kemono.su
 c6.somalisounds.com
 c6.statcounter.com
-c6.statcounter.com #[Analytics.Tracker]
 c6.zedo.com
 c600.cz
 c603.info
@@ -197243,7 +197217,6 @@ cad-comic.com
 cad-vision.com
 cad.659t.cn
 cad.chosun.com
-cad.chosun.com #[RealMedia]
 cad.donga.com
 cad.lat
 cad.youku.com
@@ -218841,7 +218814,7 @@ cc.connextra.com
 cc.dynamicdns.co.uk
 cc.histoires-de-sexe.club
 cc.i2i.jp
-cc.iwon.com #[iWon Progressive Counter]
+cc.iwon.com
 cc.lbesec.com
 cc.liveleak.com
 cc.m.jd.com
@@ -218961,7 +218934,7 @@ ccc.mmmojalekaren-sssk.sbs
 ccc.sys.intl.xiaomi.com
 ccc.sys.miui.com
 ccc00.opinionlab.com
-ccc01.opinionlab.com #[msn.com]
+ccc01.opinionlab.com
 ccc220.weebly.com
 ccc26.biz
 ccc354db8e.05cb34d5f9.com
@@ -219826,7 +219799,7 @@ cdn.alistcloud.com
 cdn.alleliteads.com
 cdn.altitudeplatform.com
 cdn.ambientplatform.vn
-cdn.amgdgt.com #[WebBug]
+cdn.amgdgt.com
 cdn.amplitude.com
 cdn.appdynamics.com
 cdn.appnext.com
@@ -219852,7 +219825,7 @@ cdn.augur.io
 cdn.auply.io
 cdn.autoads.asia
 cdn.avantisvideo.com
-cdn.avmws.com #[AvantMetrics]
+cdn.avmws.com
 cdn.axphotoalbum.top
 cdn.ayads.co
 cdn.banner.thumbplay.com
@@ -224856,7 +224829,6 @@ cetoutix.free.fr
 cetrapublishing.com
 cetrio.blogspot.com
 cetrk.com
-cetrk.com #[Crazy Egg]
 cets.zone
 cetsex.com
 cetsinc.com
@@ -225563,7 +225535,6 @@ cgi.fleetia.eu
 cgi.honesty.com
 cgi.i-mobile.co.jp
 cgi.sexlist.com
-cgi.sexlist.com #[Tracking.Cookie]
 cgi1.sexlist.com
 cgiaiptgdasfi.site
 cgiaysvjnljyk.online
@@ -226669,7 +226640,7 @@ changboa-trading-com-cn.pages.dev
 changceiling.icrmapp.com
 changcogi.free.fr
 changdeacorp.com
-changduk26.com # Facebook trojan
+changduk26.com
 change-bank.org
 change-ip.shaunbond54123.workers.dev
 change-lly.com
@@ -231622,7 +231593,7 @@ chelgrundt.info
 chelgruntbjordvalkista.pro
 chelgruntoven.pro
 chelgruntvalsk.pro
-chelick.net # Facebook trojan
+chelick.net
 chelin66.tumblr.com
 chelkampfort.pro
 chelkristoft.pro
@@ -239002,7 +238973,7 @@ citfbcb.com
 citgroup.112.2o7.net
 cithudxab.in
 citi-landing-static.pages.dev
-citi.bridgetrack.com #[Tracking.Cookie]
+citi.bridgetrack.com
 citi.bridgetrack.com.edgesuite.net
 citi69.com
 citibiking.com
@@ -242837,7 +242808,7 @@ click.aliexpress.com
 click.aliyun.com
 click.allkeyshop.com
 click.appinthestore.com
-click.atdmt.com #[Tracking.Cookie]
+click.atdmt.com
 click.axiatraders.com
 click.benefits.partnercomm.net
 click.bes.baidu.com
@@ -243358,7 +243329,6 @@ clickspay.ru
 clickspersecond.com
 clickspinners.com
 clickspring.net
-clickspring.net #used by a spyware product called PurityScan
 clickss.help
 clickstat360.com
 clickstatsview.earnmoneycasinos.com
@@ -244356,7 +244326,6 @@ clit.xyz
 clit007.ch
 clit1.sex-tracker.com
 clit1.sextracker.com
-clit1.sextracker.com #[Tracking.Cookie]
 clit1.sextracker.de
 clit10.sex-tracker.com
 clit10.sextracker.com
@@ -253865,10 +253834,10 @@ collectmagicmoments.tumblr.com
 collector-1.ex.co
 collector-1054.tvsquared.com
 collector-12255.tvsquared.com
-collector-184.tvsquared.com #[Piwik.Analytics]
-collector-195.tvsquared.com #[Piwik.Analytics]
+collector-184.tvsquared.com
+collector-195.tvsquared.com
 collector-2398.tvsquared.com
-collector-428.tvsquared.com #[Piwik.Analytics]
+collector-428.tvsquared.com
 collector-6651.tvsquared.com
 collector-9306.us.tvsquared.com
 collector-analytics.efigence.com
@@ -256146,7 +256115,7 @@ community-trustfi.com
 community-wallet.com
 community-wallet.org
 community-zet.org
-community.adlandpro.com #[Tracking.Cookie]
+community.adlandpro.com
 community.allhiphop.com
 community.billions-claim.xyz
 community.gtst.gr
@@ -259936,7 +259905,7 @@ content.ingbank.pl
 content.inhousedsp.com
 content.integral-marketing.com
 content.interracialreality.com
-content.ipro.com #[WebBug]
+content.ipro.com
 content.jjvids.com
 content.joinaxxess.com
 content.leenks.com
@@ -264509,7 +264478,7 @@ counter.fateback.com
 counter.gamespy.com
 counter.hackers.lv
 counter.hitbox.com
-counter.hitslink.com #[Tracking.Cookie]
+counter.hitslink.com
 counter.hitslinks.com
 counter.hyipexplorer.com
 counter.inetusa.com
@@ -264644,7 +264613,6 @@ counter29.bravenet.com
 counter3.bravenet.com
 counter3.sextracker.be
 counter3.sextracker.com
-counter3.sextracker.com #[Tracking.Cookie]
 counter3.sextracker.de
 counter30.bravenet.com
 counter31.bravenet.com
@@ -264715,11 +264683,8 @@ counterplaygames.com
 counterpunch.biz
 counters.150m.com
 counters.auctionhelper.com
-counters.auctionhelper.com # comment these
 counters.auctionwatch.com
-counters.auctionwatch.com # out to allow
 counters.auctiva.com
-counters.auctiva.com # tracking by
 counters.booking.com
 counters.freewebs.com
 counters.honesty.com
@@ -267159,7 +267124,6 @@ cqbz789.blogspot.com
 cqc.ru
 cqcaoltqtarmz.space
 cqcounter.com
-cqcounter.com #[WebBug]
 cqcpazetvhaso.website
 cqcsvgiryffsf.online
 cqddswpwncsxrqfcdxffyvvetxjbdc.s3.us-west-1.amazonaws.com
@@ -281762,7 +281726,7 @@ cyclonedieselpower.c13.hesecure.com
 cyclonode.pages.dev
 cyclopede03.weebly.com
 cyclops-pornstar.tumblr.com
-cyclops.prod.untd.com #[RealMedia]
+cyclops.prod.untd.com
 cyclopsdial.com
 cyclopswarrior.blogspot.com
 cyclopsxxxl.tumblr.com
@@ -283089,7 +283053,6 @@ d1f94w321xtzmt.cloudfront.net
 d1f9tkqiyb5a97.cloudfront.net
 d1f9x963ud6u7a.cloudfront.net
 d1fc8wv8zag5ca.cloudfront.net
-d1fc8wv8zag5ca.cloudfront.net #[Snowplow JavaScript tracker]
 d1fee3a146636cbf458f7e55.pages.dev
 d1fs2ef81chg3.cloudfront.net
 d1ftkft7iiluq6.cloudfront.net
@@ -283539,7 +283502,7 @@ d2byrpuyl3x3q4.cloudfront.net
 d2c.ne.jp
 d2c1htpgj.com
 d2c2pscv8ayc0e.cloudfront.net
-d2c8v52ll5s99u.cloudfront.net #[comscore][affects arstechnica/wired/vogue/vanity fair]
+d2c8v52ll5s99u.cloudfront.net
 d2camyomzxmxme.cloudfront.net
 d2cgumzzqhgmdu.cloudfront.net
 d2cks7a55v1q1c.cloudfront.net
@@ -284556,7 +284519,7 @@ da.hunantv.com
 da.mgtv.com
 da.mmarket.com
 da.netease.com
-da.newstogram.com #[WebBug]
+da.newstogram.com
 da.oipzyrzffum.ovh
 da.pizdefutute.com
 da.pornandxxxvideos.com
@@ -291690,7 +291653,7 @@ data-vault.pages.dev
 data-volfed.firebaseapp.com
 data-volfed.web.app
 data-warehouse-integration-center.pages.dev
-data.abebooks.com #[WebBug.eluminate]
+data.abebooks.com
 data.ad-score.com
 data.adobe.l-god.cn
 data.ads.heytapmobi.com
@@ -291757,7 +291720,7 @@ data.mistat.xiaomi.com
 data.mob.com
 data.mobclix.com
 data.murdoog.com
-data.nal.usda.gov #[Universal Federated Analytics]
+data.nal.usda.gov
 data.namesakeoscilloscopemarquis.com
 data.netscope.marktest.pt
 data.nexxt.com
@@ -294264,13 +294227,13 @@ db-ent.com
 db-xxx.tumblr.com
 db-z.fr
 db.linkrunops.pics
-db.riskwaters.com #[WebTrends]
+db.riskwaters.com
 db.safemessaging.org
 db.seexxvid.com
 db.sigmarelogios.com.br
 db.solana-baltic.com
 db.utag.ijinshan.com
-db0.net-filter.com #[WebtraffIQ Code]
+db0.net-filter.com
 db0.sitestats.com
 db033pq6bj64g.cloudfront.net
 db0a4b4eb7.com
@@ -294561,7 +294524,7 @@ dc.dqa.samsung.com
 dc.letv.com
 dc.lsosad.com
 dc.reactor.cc
-dc.sify.com #[WebTrends]
+dc.sify.com
 dc.tensgpt.com
 dc.webtrends.com
 dc.widespace.com
@@ -294591,7 +294554,6 @@ dc8na2hxrj29i.cloudfront.net
 dc8p.com
 dc8x6.tumblr.com
 dc8xl0ndzn2cb.cloudfront.net
-dc8xl0ndzn2cb.cloudfront.net #[Snowplow analytics]
 dca-sol.fun
 dcads.sina.com.cn
 dcaffeinated.blogspot.com
@@ -294602,7 +294564,7 @@ dcakwfzcjfjjb.life
 dcalld.riga-aparts.com
 dcalv201811.weebly.com
 dcanscapital.co.uk
-dcapps.disney.go.com #[WebBug]
+dcapps.disney.go.com
 dcapugcaiirxs.site
 dcardiact.tumblr.com
 dcarmor.com
@@ -294793,7 +294755,7 @@ dcrun.co.uk
 dcs-report.com
 dcs.flycobrajet.com
 dcs.netbiscuits.net
-dcs.wtlive.com #[Tracking.Cookie]
+dcs.wtlive.com
 dcs2.weebly.com
 dcs3.com
 dcs68.com
@@ -299082,8 +299044,8 @@ delaynice.com
 delaysorganic.biz
 delaysstone.click
 delb.mspaceads.com
-delb.myspace.com #[ad.yieldmanager.com]
-delb2.myspace.com #[media.fimnetwork.com]
+delb.myspace.com
+delb2.myspace.com
 delbaar.com
 delbbc.blogspot.com
 delboysdaughter.blogspot.com
@@ -300634,7 +300596,7 @@ dempc07.tumblr.com
 dempdyw.over-blog.com
 dempsey15chasebank.finance.blog
 demr.mspaceads.com
-demr.myspace.com #[media.fimnetwork.com]
+demr.myspace.com
 demr.opt.fimserve.com
 demsexypics-blr.tumblr.com
 demsexyrandomyiffgirls-blog.tumblr.com
@@ -304046,7 +304008,7 @@ desuhentai.net
 desunex.com
 desura.com
 desusexmachina.tumblr.com
-desv383oqqc0.cloudfront.net #[Popcorn Metrics]
+desv383oqqc0.cloudfront.net
 desvan1869.tumblr.com
 desvaneiossexuais.tumblr.com
 desvenciar.tumblr.com
@@ -309491,7 +309453,7 @@ digestthemarket.com
 digestum.eu
 diget.xyz
 digg-girl.blogspot.com
-digg.analytics.live.com #[WebBug]
+digg.analytics.live.com
 digg3v.tumblr.com
 digg4sex.tumblr.com
 digger-one.tumblr.com
@@ -310987,7 +310949,7 @@ dimensiongay.tumblr.com
 dimensionvegana.com
 dimensionxxx.tumblr.com
 dimepie.shop
-dimeprice.com # "spam bugs"
+dimeprice.com
 dimercado.blogspot.com
 dimerelus.cyou
 dimereport.com
@@ -311682,7 +311644,7 @@ direct2u-escorts.co.uk
 direct4papa.store
 directaclick.com
 directactivesystemsd.info
-directads.mcafee.com #[Tracking.Cookie]
+directads.mcafee.com
 directadvert.ru
 directalenquiries.blogspot.com
 directavenue.tech
@@ -319071,7 +319033,6 @@ docs.kpis.ae
 docs.ledgerpropertiesllc.com
 docs.liveairdrop.com
 docs.pipenv.org
-docs.pipenv.org # https://github.com/StevenBlack/hosts/issues/1635
 docs.ratesexchange.eu
 docs.revv.so
 docs.tigoostudios.com
@@ -320951,7 +320912,7 @@ domainnamepanel.com
 domainnow.yourtrap.com
 domainofsex.com
 domainova.cc
-domainpark.sitelutions.com #[Parking Service]
+domainpark.sitelutions.com
 domainparkingmanager.it
 domainplayersclub.com
 domainporn.com
@@ -320970,7 +320931,7 @@ domainsend-grid.com
 domainserver1.weebly.com
 domainsiren.org
 domainsnow.xyz
-domainsponsor.com #[Tracking.Cookie][WIPO.D2006-0523]
+domainsponsor.com
 domainssign.whilebits.com
 domainssupertools.com
 domainsteam.de
@@ -325736,7 +325697,7 @@ downloadxxxxvideos.blogspot.com
 downloadyouporn.com
 downloadyouporn.net
 downloadyt.com
-downloadz.us #[Spamdexing]
+downloadz.us
 downloadzfree.com
 downlodfilmbaratdanjepang.blogspot.com
 downlodjavxxx.blogspot.com
@@ -334694,7 +334655,7 @@ e-mam.vila.bol.com.br
 e-manager-kanri.com
 e-manga.pl
 e-mann15.blogspot.com
-e-marketing.entelchile.net #[RealMedia]
+e-marketing.entelchile.net
 e-mass.top
 e-massage.narod.ru
 e-mature.com
@@ -334918,7 +334879,7 @@ e-zeitung.de
 e-zikoaptekad.shop
 e-znane.pl
 e-zoom.com.cn
-e-zshopper.activeshopper.com #[Adware.ActivShop]
+e-zshopper.activeshopper.com
 e-zug.com
 e.60sk.ru
 e.8888.ai
@@ -340741,7 +340702,7 @@ eefje.gbook.nl
 eefscholars.com
 eefteeftoa.net
 eega.hit.gemius.pl
-eegad.freeservers.com #[Tracking.Cookie]
+eegad.freeservers.com
 eegay.com
 eegcdeyi.com
 eegde.adocean.pl
@@ -342577,7 +342538,7 @@ eiselefahrrad.de
 eisenachladies.de
 eisenbein.com
 eisenbergbank.com
-eisenstein.dk #[tracking.ping]
+eisenstein.dk
 eishasharma.in
 eishoky.de
 eisonline.com
@@ -349210,7 +349171,7 @@ en.kawaiixpic.com
 en.kechtube.com
 en.kinkygirlz.com
 en.letsgirlz.com
-en.likefever.org # Facebook trojan
+en.likefever.org
 en.lingeriexgirl.com
 en.live.18xxxvideo.com
 en.livepornbabes.com
@@ -374740,7 +374701,7 @@ existinrealityxxx.tumblr.com
 existmarm.club
 exists-mazard.icu
 exit-ad.com
-exit-ad.de #[Tracking.Cookie]
+exit-ad.de
 exit-deutschland.de
 exit-hits.com
 exit-vr.de
@@ -377164,7 +377125,6 @@ extreme-developers.com
 extreme-dierensex-films.startspot.nl
 extreme-dildos-porno.startspot.nl
 extreme-dm.com
-extreme-dm.com #[WebBug]
 extreme-domina.de
 extreme-erotica.com
 extreme-facesitting.com
@@ -385670,7 +385630,7 @@ fashion-models.org
 fashion-ol.com.pl
 fashion-online.net
 fashion-outlet.fr
-fashion-tube.be #[Win32/InstallMonetizer.AN]
+fashion-tube.be
 fashion-veiled.blogspot.com
 fashion-ventes-privees.fr
 fashion.blog
@@ -400043,7 +400003,7 @@ fims-de-sexe.blogspot.com
 fimseloxi.co.com
 fimserve.askmen.com
 fimserve.com
-fimserve.ign.com #[fimserve.myspace.com]
+fimserve.ign.com
 fimserve.myspace.com
 fimsex.biz
 fimsex.blog
@@ -404551,7 +404511,7 @@ fl.nhrfc.cc
 fl.pobgw.cc
 fl.uhnza.cc
 fl.yhbva.cc
-fl01.ct2.comclick.com #[Tracking.Cookie]
+fl01.ct2.comclick.com
 fl0b9u6yhhxuo3khlxcbrdvt.pages.dev
 fl0hg5wlr.com
 fl1-high.tumblr.com
@@ -420158,7 +420118,7 @@ freehustlers.com
 freeimagefap.com
 freeimagenow.blogspot.com
 freeimages.blogsome.com
-freeimghost.trafflow.com #[Spamdexing]
+freeimghost.trafflow.com
 freeincestflix.com
 freeincestpic.com
 freeincestpicture.com
@@ -428604,7 +428564,6 @@ fu-tsuma.com
 fu-zoku-info.net
 fu.fuyuan.ru
 fu.golikeus.net
-fu.golikeus.net # Facebook trojan
 fu.net
 fu0069.blogspot.com
 fu10voyeur.blogspot.com
@@ -437099,7 +437058,6 @@ funnypornvids.com
 funnypornxxx.blogspot.com
 funnyrank.com
 funnyreign.com
-funnyreign.com # heavy spam (Site Advisor received 1075 e-mails/week)
 funnysex-2.tumblr.com
 funnysex.it
 funnysex.nl
@@ -445787,7 +445745,7 @@ gameuses.fr
 gameuytin.site
 gamev6.com
 gamev99.biz
-gamevance.com #[Trojan-Downloader.Win32.Small.gkk]
+gamevance.com
 gamevault.ca
 gamevee.com
 gameventurecapital.cf
@@ -446780,7 +446738,7 @@ ganki-sha.com
 ganko.store
 ganmodoki.net
 gannett.demdex.net
-gannett.gcion.com #[glb.adtechus.com]
+gannett.gcion.com
 gannettbroadcast.us.intellitxt.com
 gannettwisconsin.us.intellitxt.com
 ganniball-lordfilm.ru
@@ -462000,7 +461958,7 @@ gdwph.com
 gdwrench.tumblr.com
 gdyidjfdievbd.net
 gdyjs.com
-gdyn.cnn.com #[WebBug]
+gdyn.cnn.com
 gdyn.cnngo.com
 gdyn.nba.com
 gdyn.veryfunnyads.com
@@ -466616,7 +466574,7 @@ get.successpath.ai
 get.theexprogram.com
 get.thisisvegas.com
 get.tutoads.tv
-get.whitesmoke.com #[Adware.Zugo.B]
+get.whitesmoke.com
 get.x-link.pl
 get017.click
 get10krobux.vercel.app
@@ -468441,7 +468399,7 @@ ggjs.d17.cc
 ggkelliver.tumblr.com
 ggl64fistman.tumblr.com
 gglc.org.uk
-gglcash4u.info # twitter worm
+gglcash4u.info
 gglegion.blogspot.com
 gglgg.com
 ggljjk.cc
@@ -478270,7 +478228,6 @@ goatsandlions.com
 goatse.bz
 goatse.ca
 goatse.cx
-goatse.cx # More information on sites such as
 goatse.fr
 goatse.gay
 goatse.info
@@ -479597,7 +479554,7 @@ goksg.com
 goksmejewlqpk.space
 goktekinenerji.net
 goku-jou.com
-goku.brightcove.com #[WebBug]
+goku.brightcove.com
 goku.com
 gokuan.37.free.fr
 gokubenasty.tumblr.com
@@ -482774,7 +482731,7 @@ gositego.live
 gositeloads.com
 gositus.net
 gosjumpy.com
-goska.siol.net #[RealMedia]
+goska.siol.net
 goskin.pro
 goskonkurs.ru
 goslotgacor365.weebly.com
@@ -491366,7 +491323,7 @@ gsex.club
 gsex.com.ua
 gsexe.com
 gsexy.com.br
-gsf-cf.softonic.com #[Win32/OpenCandy.C]
+gsf-cf.softonic.com
 gsfatty.weebly.com
 gsfcloud.com
 gsfpdvjkpishb.website
@@ -491801,7 +491758,7 @@ gtopstats.com
 gtosmdjgn.xyz
 gtoupama.fr
 gtp.fyi
-gtp1.acecounter.com #[Tracking.Cookie]
+gtp1.acecounter.com
 gtp16.acecounter.com
 gtp74.store
 gtplanet.net
@@ -503227,7 +503184,7 @@ hatporn8.cyou
 hatqnnwgdxvkq.online
 hatrabbit.se
 hatrbring.zhanna.com
-hatrecord.ru # Facebook trojan
+hatrecord.ru
 hatred.com
 hatredspongetrustworthy.com
 hatrung.com.vn
@@ -504382,7 +504339,6 @@ hc16tz0u58-sdk.rum.aliyuncs.com
 hc18.com
 hc1kycrud.com
 hc2.humanclick.com
-hc2.humanclick.com #[Tracking.Cookie]
 hc6.org
 hc6me.tumblr.com
 hc8uf94knvyq3gm9km187wuct3wx6r5w2.cfd
@@ -517794,7 +517750,7 @@ hits.spylog.com
 hits.tf.rs
 hits.theguardian.com
 hits.top.lv
-hits.webstat.com #[Tracking.Cookie]
+hits.webstat.com
 hits3.truehits.net
 hits4counter.de
 hits4me.com
@@ -526376,7 +526332,7 @@ hostinglex-academy.pro
 hostingoot.com
 hostingoutlook.com
 hostingpagina.com
-hostingprod.com #[WebBug]
+hostingprod.com
 hostingsbaratos.com
 hostingtestluc.com
 hostingtinysoft.space
@@ -537094,7 +537050,7 @@ hsadspixel.net
 hsaotome.blogspot.com
 hsasl.harmonytx.org
 hsav.xyz
-hsb-canada.com # phishing site for hsbc.ca
+hsb-canada.com
 hsbabes.blogspot.com
 hsbc.ratereset.net
 hsbc6.cashanalytics.com
@@ -543111,7 +543067,7 @@ i.keezip.com
 i.kissmetrics.com
 i.l-dsp.inmobicdn.net
 i.l-new.inmobicdn.net
-i.l.cnn.net #[WebBug]
+i.l.cnn.net
 i.l.inmobicdn.net
 i.liadm.com
 i.libertystmedia.com
@@ -546988,7 +546944,7 @@ iesha.de
 ieshot.tistory.com
 ieslaisleta.net
 iesnare.co.uk
-iesnare.com # See http://www.codingthewheel.com/archives/online-gambling-privacy-iesnare
+iesnare.com
 iespl.com.sg
 iesprowhm.com
 iestates1.weebly.com
@@ -547248,7 +547204,6 @@ ifplugpreparing.com
 ifporno.com
 ifr335.tumblr.com
 iframe.adultfriendfinder.com
-iframe.adultfriendfinder.com #[Adware.Redalert]
 iframe.cam
 iframe.co.id
 iframe.lachainemeteo.com
@@ -550910,7 +550865,6 @@ images-fanta.centerblog.net
 images-hentai.centerblog.net
 images-humour.webcindario.com
 images-pw.secureserver.net
-images-pw.secureserver.net #[Parking Service]
 images-rhino.rhino-rails-account.workers.dev
 images-sexe.perfecturl.com
 images-static.vrvm.com
@@ -550952,10 +550906,9 @@ images.cybereps.com
 images.d2pass.com
 images.dable.io
 images.dailydiscounts.com
-images.dailydiscounts.com # "spam bugs"
 images.datatrics.com
 images.dayoo.com
-images.ddc.com #[Parking Service]
+images.ddc.com
 images.decaturish.com
 images.directtrack.com
 images.domainsponsor.com
@@ -551101,7 +551054,7 @@ imagesbox.com
 imagesbyjean.com
 imagesbyrobert.com
 imagescream.com
-imagescroll.detik.com #[WebBug]
+imagescroll.detik.com
 imagescrues.canalblog.com
 imagesds.com
 imagesearchrelationships.com
@@ -551735,7 +551688,7 @@ img.opentracker.net
 img.pantyxart.com
 img.pantyxgirl.com
 img.pantyxpic.com
-img.parked.ru #[Parking Service]
+img.parked.ru
 img.peachgirlz.com
 img.perfectxbody.com
 img.perfectxpic.com
@@ -553757,7 +553710,7 @@ imgs2.aanetwork.vn
 imgs3cdn.adultempire.com
 imgsct.cookiebot.com
 imgsen.com
-imgserv.adbutler.com #[Tracking.Cookie]
+imgserv.adbutler.com
 imgsexhd.blogspot.com
 imgsexxy.pages.dev
 imgsexy.com
@@ -554723,7 +554676,7 @@ impactradius-go.com
 impactrealityxr.com
 impactrelationnel.com
 impactrsvp1.weebly.com
-impacts.alliancehub.com # "spam bugs"
+impacts.alliancehub.com
 impactsalespodcast.com
 impactslam.com
 impactsofgambling.com
@@ -554908,7 +554861,7 @@ impfi.tradedoubler.com
 impfintradfirm.pro
 impfr.tradedoubler.com
 impgames.com
-impgb.tradedoubler.com #[WebBug]
+impgb.tradedoubler.com
 imphelp.site
 impi88.club
 impicsacra.cyou
@@ -566673,7 +566626,7 @@ invoimeado.qen8vorel.lat
 invoke.ml
 invokeshop.com
 invokewizard.com
-invol.co # tracking
+invol.co
 involdisco.cyou
 involla.com
 involuckkels.info
@@ -588801,7 +588754,7 @@ jmlkjidsummer-conference-2026.mario-s-event-organization.fullsailevents.com
 jmlkjihsummer-conference-2026.mario-s-event-organization.fullsailevents.com
 jmlogistica.com
 jmlp.app
-jmm.livestat.com #[Tracking.Cookie]
+jmm.livestat.com
 jmm209.tumblr.com
 jmmccannadultfiction.com
 jmmodels.com.ar
@@ -594246,7 +594199,7 @@ js.hailangouwu.com
 js.himediads.com
 js.hnscom.com
 js.hotkeys.com
-js.hs-analytics.net #[HubSpot Analytics Tracking Code]
+js.hs-analytics.net
 js.hs-scripts.com
 js.hscollectedforms.net
 js.hsleadflows.net
@@ -594309,7 +594262,7 @@ js.ptengine.com
 js.pulseinsights.com
 js.qixing777.com
 js.rating-widget.com
-js.redtram.com #[RedTramCookies]
+js.redtram.com
 js.rev.iq
 js.revsci.net
 js.rfp.fout.jp
@@ -594376,7 +594329,7 @@ js2.hdzog.com
 js2254.hfxcsl.cn
 js2425.tumblr.com
 js2json.com
-js3.clickzs.com #[Tracking.Cookie]
+js3.clickzs.com
 js34dc10.gamooga.com
 js4.clickzs.com
 js4.eastmoney.com
@@ -598249,7 +598202,6 @@ justdylanjordan.tumblr.com
 juste-pour-un-soir.com
 juste.crade.over-blog.fr
 juste.ru
-juste.ru # Twitter trojan
 justeabsolue.unblog.fr
 justeatitbitch.tumblr.com
 justebony.com
@@ -611972,7 +611924,6 @@ kirenunlciun.webflow.io
 kires.umk-spo.biz
 kirgiz-porno.com
 kirgo.at
-kirgo.at # Facebook phishing attempt
 kirgo.com
 kiri-no-hana.net
 kiriaseorella.pages.dev
@@ -616218,7 +616169,6 @@ konfirmasicl9middanaa.pages.dev
 konfirmasih71.weebly.com
 konfirmasiii-01.weebly.com
 konflow.com
-konflow.com # Facebook trojan
 konfortaxi.com
 konfupetshop.com
 kong-postage.info
@@ -624236,7 +624186,7 @@ l0ye.blogspot.com
 l1-1.anzu.io
 l1.audiomob.com
 l1.britannica.com
-l1.cdn.qnsr.com #[WebBug]
+l1.cdn.qnsr.com
 l1.pl
 l1.qsstats.com
 l1.zedo.com
@@ -647787,7 +647737,6 @@ likepornstar.com
 likeporntube.com
 likeporntube.net
 likeportal.com
-likeportal.com # Facebook trojan
 likepuffypussy.tumblr.com
 likera.com
 likerawpleasure.tumblr.com
@@ -647827,7 +647776,6 @@ likesofkilippcpl.tumblr.com
 likesomefun.tumblr.com
 likespenis.tumblr.com
 likespike.com
-likespike.com # Facebook trojan
 likespuncopper.tumblr.com
 likesthemsmall.tumblr.com
 likestowatcher.tumblr.com
@@ -647837,9 +647785,9 @@ likethedog.com
 likethemfreakygirls.tumblr.com
 likethesex.com
 likethetu.blogspot.com
-likethis.mbosoft.com # Facebook trojan
+likethis.mbosoft.com
 likethisbutsexy.tumblr.com
-likethislist.biz # Facebook trojan
+likethislist.biz
 likethreesomesex.tumblr.com
 liketitbig.tumblr.com
 liketocheat.com
@@ -649842,7 +649790,7 @@ link.howardnapper.co.uk
 link.infineon.cn
 link.info.livejasmin.com
 link.informer.com
-link.ixs1.net #[WebBug]
+link.ixs1.net
 link.jungetitten.de
 link.krxd.net
 link.kunstsignal.com
@@ -660915,7 +660863,7 @@ log.ads-m.net
 log.adsplay.net
 log.adtimaserver.vn
 log.adywind.com
-log.aebn.net #[WebBug.eluminate]
+log.aebn.net
 log.agoop.net
 log.ahamo.com
 log.aispeech.com
@@ -661065,7 +661013,6 @@ log.ncaudienceexchange.com
 log.netsoft2012.com
 log.news.zing.vn
 log.newsvine.com
-log.newsvine.com #[WebBug]
 log.ngaynay.vn
 log.nguoimuanha.vn
 log.nhandan.vn
@@ -661076,7 +661023,7 @@ log.oceanzz.xyz
 log.ohou.se
 log.olark.com
 log.opentracker.net
-log.optimizely.com #[WebBug]
+log.optimizely.com
 log.oto.com.vn
 log.outbrain.com
 log.outbrain.org
@@ -661255,7 +661202,7 @@ log5-misc-lq.amemv.com
 log6.reader.qq.com
 log999.goo.ne.jp
 loga.hit-parade.com
-loga.xiti.com #[Tracking.Cookie]
+loga.xiti.com
 logacii.pro
 logadog.net
 logadogatas.zip.net
@@ -662159,7 +662106,7 @@ login.tenxads.com
 login.thetrafficboss.com
 login.thing02.com
 login.topclickpick.com
-login.tracking101.com #[Tracking.Cookie]
+login.tracking101.com
 login.trinytymedia.com
 login.trustmarksview.online
 login.uptimebuildview.space
@@ -662594,7 +662541,7 @@ logs.gshopper.com
 logs.hotstar.com
 logs.ifunny.co
 logs.ironsrc.mobi
-logs.loggly.com #[WebBug]
+logs.loggly.com
 logs.majesticbank.de
 logs.mezmo.com
 logs.nandu.com
@@ -662683,7 +662630,7 @@ logv144.xiti.com
 logv145.xiti.com
 logv16.xiti.com
 logv17.xiti.com
-logv18.xiti.com #[WebBug]
+logv18.xiti.com
 logv19.xiti.com
 logv2-kienthuc.epicdn.me
 logv2.kienthuc.net.vn
@@ -675591,7 +675538,7 @@ m.tzh019.cn
 m.u966.com
 m.uczzd.cn
 m.ugtechnology-demo.cc
-m.usersonline.com #[WebBug]
+m.usersonline.com
 m.v-binance.com.cn
 m.v.fwmrm.net
 m.vheituz.cn
@@ -679436,7 +679383,7 @@ mailcenter11.weebly.com
 mailcentredepartment001.weebly.com
 mailcentreupdate892.weebly.com
 mailcgi-plus.co.ke
-mailcheckisp.biz # "spam bugs"
+mailcheckisp.biz
 mailchoiceindia.weebly.com
 mailcoinbase.com
 mailcomm.weebly.com
@@ -679493,7 +679440,7 @@ mailestaucou.net
 mailfemale.com
 mailfemale.nl
 mailfolderdefault0inboxorange.framer.media
-mailfoogae.appspot.com # Streak email tracker
+mailfoogae.appspot.com
 mailforapps.weebly.com
 mailfrontlinegrouporg.weebly.com
 mailfrontpageredirect.w3spaces.com
@@ -679553,7 +679500,7 @@ mailmail083.weebly.com
 mailman.anu.edu.au
 mailmanqc.tumblr.com
 mailmarketing.pro
-mailmetromedia.amp.permutive.com #ad
+mailmetromedia.amp.permutive.com
 mailmunch.s3.amazonaws.com
 mailn.weebly.com
 mailnarakoreaonline.weebly.com
@@ -685061,7 +685008,7 @@ map-location.info
 map-of-switzerland.com
 map-s.online
 map.go.affec.tv
-map.media6degrees.com #[WebBug]
+map.media6degrees.com
 map.st
 map4444.tumblr.com
 map7.com
@@ -696823,7 +696770,7 @@ media.admob.com
 media.adnetwork.vn
 media.adop.asia
 media.adrcdn.com
-media.adrevolver.com #[Tracking.Cookie]
+media.adrevolver.com
 media.adrime.com
 media.ads.gfsrv.net
 media.adtimaserver.vn
@@ -696865,7 +696812,7 @@ media.espace-plus.net
 media.evolv.ai
 media.exchange-it.com
 media.fairlink.ru
-media.fastclick.net # Likewise, this may interfere with some
+media.fastclick.net
 media.fc2.com
 media.foundry42.com
 media.freeones.com
@@ -732783,7 +732730,7 @@ msgpbwbfradny.website
 msgrindbbstories.blogspot.com
 msgrouppolicy.vg
 msgsafe.net
-msgtag.com #[Email tracker]
+msgtag.com
 msgulfcoasman.tumblr.com
 msgv6.qy.net
 msgyciiekssnb.space
@@ -732976,7 +732923,7 @@ msn5vg8em.com
 msna1com.112.2o7.net
 msnaccountservices.112.2o7.net
 msnad.nuggad.net
-msnads-wm9.fplive.net #[MSN Video Ads]
+msnads-wm9.fplive.net
 msnaughty.com
 msnaughty.inadult.com
 msnaughtynikki.com
@@ -733339,13 +733286,13 @@ mt2.mtree.com
 mt23ze.super.spx.co.uk
 mt2norge.com
 mt32.mtree.com
-mt34.mtree.com #[Google.Diagnostic]
+mt34.mtree.com
 mt35.mtree.com
 mt37.mtree.com
-mt4.mtree.com #[xxxtoolbar.com]
+mt4.mtree.com
 mt455.com
 mt5-web3-dev.pages.dev
-mt55.mtree.com #[Troj/Istbar-BL]
+mt55.mtree.com
 mt565459.blogspot.com
 mt58.mtree.com
 mt5e4fapp.com
@@ -741695,7 +741642,6 @@ mylifesexxx.tumblr.com
 mylifespankedhusband.blogspot.com
 mylifetoperfection.blogspot.com
 mylike.co.uk
-mylike.co.uk # Facebook trojan
 myliker.com
 mylilfucktoy.tumblr.com
 mylindt-entreprise.com
@@ -754028,7 +753974,7 @@ nb.5.p2l.info
 nb.gay.bingo
 nb.hdsex2.com
 nb.matureclub.com
-nb.myspace.com #[WebBug]
+nb.myspace.com
 nb.quatchmelinis.cyou
 nb.shemale.movie
 nb.tamilserut.cfd
@@ -754538,7 +754484,6 @@ ndorogaya.ru
 ndottaylor.tumblr.com
 ndourapfeafmy.space
 ndparking.com
-ndparking.com #[Parking Service]
 ndpg.tumblr.com
 ndprocesosfultr.org
 ndprxx.fit
@@ -772013,7 +771958,7 @@ now-uphld-us.pages.dev
 now-uphold-en.pages.dev
 now-uphold.pages.dev
 now-walletid-issue.com
-now.eloqua.com #[WebBug][Tracking.Cookie]
+now.eloqua.com
 now.ge
 now.gg
 now.laurita.org
@@ -773332,7 +773277,7 @@ ntkrnlpa.cn
 ntkrnlpa.info
 ntl.wtf
 ntlex.com
-ntlligent.info #[Spamdexing]
+ntlligent.info
 ntlurfixeyzlf.vip
 ntlysearchingfora.com
 ntmdela.com
@@ -780011,7 +779956,7 @@ o.biznes-treningi-dlya-rukovodit.ru
 o.bluewin.ch
 o.cityads.com
 o.cmp.advertising.com
-o.detik.com #[WebBug]
+o.detik.com
 o.fandango.com
 o.go2yd.com
 o.hotsextube.tv
@@ -780817,7 +780762,7 @@ objects-of-sexual-desire.tumblr.com
 objects.abcvisiteurs.com
 objects.designbloxlive.com
 objects.reddit.com
-objects.tremormedia.com #[adserver.adtechus.com]
+objects.tremormedia.com
 objectsex.com
 objectsex.tv
 objectsofdesirebook.com
@@ -782688,7 +782633,7 @@ offers.affiliatetraction.com
 offers.brothersail.com
 offers.bycontext.com
 offers.cdn.natpal.com
-offers.cloackp.com #[ScamFraudAlert.Antispyware]
+offers.cloackp.com
 offers.filezilla-project.org
 offers.flatworldrewards.com
 offers.impower.com
@@ -796893,7 +796838,7 @@ oralqueens.com
 oralquickies.com
 orals.com
 oralse.ca
-oralse.cx # en.wikipedia.org/wiki/List_of_shock_sites
+oralse.cx
 oralsekshikayeleri.blogspot.com
 oralsex-and-analsex.com
 oralsex-bei-erkltung-vernachlssigte-mnner.pages.dev
@@ -803245,7 +803190,6 @@ p.8es.net
 p.8freeporn.com
 p.ad.gt
 p.addthis.com
-p.addthis.com #[pixel.invitemedia.com]
 p.adnxs.com
 p.adrta.com
 p.ads.roku.com
@@ -803310,7 +803254,6 @@ p.presage.io
 p.profistats.net
 p.qlogo.cn
 p.raasnet.com
-p.raasnet.com #[WebBug]
 p.reuters.com
 p.rfihub.com
 p.russ-porno.net
@@ -809201,7 +809144,7 @@ parkbig.digital
 parkbucht.com
 parkcaporrino.net
 parkcityexcavating.com
-parkcloud.dynadot.com #[Parking Service]
+parkcloud.dynadot.com
 parkcoin.ai-cryptolist.com
 parkcow.online
 parkcow.ru
@@ -809283,7 +809226,7 @@ parking1.samayiot.com
 parkingabites.tumblr.com
 parkingarts.com
 parkingay.com
-parkingcrew.net #[Parking.Service]
+parkingcrew.net
 parkingeye.uk
 parkingeye365.co.uk
 parkinggames247.com
@@ -826052,7 +825995,7 @@ pics.hqtube.org
 pics.iceporn.com
 pics.japanesebeauties.net
 pics.kindnudist.top
-pics.kolmic.com #[Parking Service]
+pics.kolmic.com
 pics.largetube.net
 pics.negozioxporn.com
 pics.nimila.mobi
@@ -830383,21 +830326,21 @@ piwalletapp.com
 piwebcams.com
 piwihi.pro
 piwik.awesomewm.org
-piwik.cam-content.com #[Piwik.Analytics]
-piwik.datawrapper.de #[Piwik.Analytics]
+piwik.cam-content.com
+piwik.datawrapper.de
 piwik.ero-advertising.com
 piwik.filecrypt.cc
 piwik.fsf.org
 piwik.ientry.com
 piwik.medienhaus.com
 piwik.micolombiadigital.gov.co
-piwik.mortgageloan.com #[Piwik.Analytics]
+piwik.mortgageloan.com
 piwik.opendesktop.org
 piwik.openstreetmap.org
 piwik.org
-piwik.pokerlistings.com #[Piwik.Analytics]
+piwik.pokerlistings.com
 piwik.rta.vn
-piwik.wsws.org #[Piwik.Analytics]
+piwik.wsws.org
 piwojyy.com
 piwox.com
 pix-art.com
@@ -830607,7 +830550,7 @@ pixel.nudgify.com
 pixel.nur.kz
 pixel.onaudience.com
 pixel.parsely.com
-pixel.pcworld.com #[WebBug]
+pixel.pcworld.com
 pixel.playbuzz.com
 pixel.pointmediatracker.com
 pixel.prb-team.com
@@ -830657,7 +830600,7 @@ pixel.yola.com
 pixel1097.everesttech.net
 pixel1324.everesttech.net
 pixel1350.everesttech.net
-pixel1370.everesttech.net #[WebBug]
+pixel1370.everesttech.net
 pixel1553.everesttech.net
 pixel1739.everesttech.net
 pixel6.wp.pl
@@ -832277,7 +832220,7 @@ pl10.landurt.com
 pl10106033.icu
 pl106067.puhtml.com
 pl107977.puhtml.com
-pl108062.puhtml.com #[Terriclicks]
+pl108062.puhtml.com
 pl109504.puhtml.com
 pl11.landofm.com
 pl11.landovn.com
@@ -841841,7 +841784,7 @@ pool-trust.top
 pool.adhsm.adhese.com
 pool.adizio.com
 pool.admedo.com
-pool.ads.netlog.com #[adhese.com]
+pool.ads.netlog.com
 pool.dichtbij.adhese.com
 pool.distilled.ie
 pool.eu.com
@@ -844611,7 +844554,7 @@ porn.mdm.li
 porn.mk
 porn.mldb.nl
 porn.mobi
-porn.mtree.com #[Dialer.Moneytree]
+porn.mtree.com
 porn.navy
 porn.net
 porn.net.au
@@ -873584,7 +873527,6 @@ privatamateure.blogspot.com
 privatamateure.cc
 privatamateure.ch
 privatamateure.com
-privatamateure.com #[Sagnet Group]
 privatamateure.de
 privatamateure.es
 privatamateure.info
@@ -876208,7 +876150,7 @@ profives.com
 profixteam.com
 profjackie114.weebly.com
 profkom-omgups.ru
-proflashdata.com # Facebook trojan
+proflashdata.com
 proflexen.pl
 proflojistik.com
 proflove.com
@@ -889432,7 +889374,7 @@ publisherride.com
 publishers.adasiaholdings.com
 publishers.adscholar.com
 publishers.bidtraffic.com
-publishers.clickbooth.com #[directleads.com]
+publishers.clickbooth.com
 publishers.domainadvertising.com
 publishers.revcontent.com
 publishers.speakol.com
@@ -889486,7 +889428,7 @@ pubpu.net
 pubquizpro.com
 pubquizquestionshq.com
 pubs.hiddennetwork.com
-pubs.mgn.net #[Grolier Network]
+pubs.mgn.net
 pubs.xl.pt
 pubsdywqiuv.com
 pubserver.xl.pt
@@ -890099,7 +890041,7 @@ pulsion-sexe.com
 pulsiongay.free.fr
 pulsionsexual.blogspot.com
 pulsiontextuelle.blogspot.com
-pulsix.com #[maxalbums.com]
+pulsix.com
 pulskytor.com
 pulsmonitor.convertri.com
 pulsmonvex-app.com
@@ -896992,7 +896934,7 @@ qrappliancerepair.net
 qrarxngrqtmioqnawg.com
 qrayduqzmtuhl.online
 qrbbbsnqrdyei.site
-qrcdownload.ibcustomerzone.com #[dware.QUADRegClean]
+qrcdownload.ibcustomerzone.com
 qrchq.vrhoeas.com
 qrcode-alligator.com
 qrcode-free.com
@@ -911237,7 +911179,7 @@ redirecting-url.com
 redirecting.page
 redirecting.pl
 redirecting7.eu
-redirectingat.com #[SkimLinks]
+redirectingat.com
 redirection-b836d.web.app
 redirection-de-la.fr
 redirection-pagechoisit.com
@@ -918235,8 +918177,8 @@ retur.ru
 return-mon.com
 return-normiebasecom.pages.dev
 return.bs.domainnamesales.com
-return.domainnamesales.com #[Parking.Service]
-return.uk.domainnamesales.com #[Parking.Service]
+return.domainnamesales.com
+return.uk.domainnamesales.com
 return2025costco.com
 returnentertainment.com
 returnersres.weebly.com
@@ -935687,7 +935629,7 @@ s20dh7e9dh.com
 s21.cnzz.com
 s211.mcall.com
 s212.ucoz.net
-s2150.t.eloqua.com #[WebBug]
+s2150.t.eloqua.com
 s22.cnzz.com
 s22.in
 s22.sissyflix.com
@@ -936095,7 +936037,7 @@ sa-vision.com
 sa.adidas.cn
 sa.aol.com.122.2o7.net
 sa.api.intl.miui.com
-sa.bbc.co.uk #[may affect iPlayer app]
+sa.bbc.co.uk
 sa.com
 sa.daily.mk
 sa.entireweb.com
@@ -946438,7 +946380,7 @@ scottishslutqueen.tumblr.com
 scottishsluts.co.uk
 scottishslutsgalore.tumblr.com
 scottishspanking.com
-scottishstuff-online.com # Canadian bank phishing site
+scottishstuff-online.com
 scottishtourismmonth.net
 scottkellyhomebuilding.com
 scottkillian.com
@@ -947999,7 +947941,7 @@ search.etargetnet.com
 search.fr
 search.freeonline.com
 search.hr
-search.in #[Parking Service]
+search.in
 search.ipromote.com
 search.ixigua.com
 search.keywordblocks.com
@@ -948027,7 +947969,7 @@ search.zzzyyyxxx.xyz
 search006.atspace.com
 search11.lycos.com
 search2.nuriclick.co.kr
-search2007.info #[Spamdexing]
+search2007.info
 search25.weebly.com
 search3-search.ixigua.com
 search34.info.com
@@ -948148,7 +948090,7 @@ searchh9box.pro
 searchhentai.com
 searchhub.icu
 searchifyy.online
-searchignited.com #[Parking.Service]
+searchignited.com
 searching-for-lolita.tumblr.com
 searching-for-oblivion.tumblr.com
 searching-the-net.com
@@ -956064,7 +956006,6 @@ server-cdn.sidoke9822.workers.dev
 server-data-20d8d.web.app
 server-dch23456789045678.vercel.app
 server-de.imrworldwide.com
-server-de.imrworldwide.com #[Tracking.Cookie]
 server-desktop.wixstudio.com
 server-dk.imrworldwide.com
 server-download.wixstudio.com
@@ -956116,7 +956057,7 @@ server.bidstack.com
 server.bittads.com
 server.connecto.io
 server.cpanelmanager.com
-server.cpmstar.com #[ads.shizmoo.com]
+server.cpmstar.com
 server.easysalepage.in.th
 server.exposebox.com
 server.findthemd.com
@@ -956501,7 +956442,6 @@ service.persianstat.com
 service.sponsorpay.com
 service.syncswap.net
 service.urchin.com
-service.urchin.com #[Urchin Tracking Module]
 service.videoplaza.tv
 service.vmos.cn
 service.weben1.com
@@ -956680,7 +956620,7 @@ services.brightline.tv
 services.cdn.speedshiftmedia.com
 services.hearstmags.com
 services.insurads.com
-services.krxd.net #[Geo.Webbug]
+services.krxd.net
 services.sdiapi.com
 services.serving-sys.com
 services.vlitag.com
@@ -1004654,7 +1004594,7 @@ sfstories.com
 sftapi.com
 sftermsthslfres.blogspot.com
 sftfanfxqjiso.website
-sftp.clickability.com #[Tracking.Cookie]
+sftp.clickability.com
 sftp.essexelectro.com
 sftp.usin.com
 sftrack.searchforce.net
@@ -1020151,9 +1020091,7 @@ sitessfr46-svg.github.io
 sitesstesest.store
 sitestat.com
 sitestats.com
-sitestats.com #[Tracking.Cookie]
 sitestats.tiscali.co.uk
-sitestats.tiscali.co.uk #[WebBug]
 sitesuiteapp.wixstudio.com
 sitesutiles.com
 sitesvision.co.il
@@ -1049605,7 +1049543,7 @@ ssyy52.xyz
 sszab.com
 sszcthuzaxba.com
 sszw7.skin
-st-1.1fichier.com #[Piwik.Analytics]
+st-1.1fichier.com
 st-a-id.anthill.vn
 st-a.anthill.vn
 st-a.cdp.asia
@@ -1049659,7 +1049597,7 @@ st.arabian-porn.com
 st.asiaxbit.com
 st.avsplow.com
 st.bebi.com
-st.blogads.com #[WebBug]
+st.blogads.com
 st.core.polyad.net
 st.crazyporn.xxx
 st.districtm.ca
@@ -1050217,7 +1050155,7 @@ stagolee.tumblr.com
 stagolk.com
 stagpartystrippers.co.uk
 stags.bluekai.com
-stags.peer39.net #[PrivacyChoice.Tracker]
+stags.peer39.net
 stagshop.com
 stahlbondage.de
 stahlhart.de
@@ -1052992,7 +1052930,7 @@ stat.aport.ru
 stat.appioapp.com
 stat.appsgeyser.com
 stat.arzamas.academy
-stat.blogads.com #[WebBug]
+stat.blogads.com
 stat.board.com.ua
 stat.botdetector.ru
 stat.browser.heytapmobi.com
@@ -1053077,9 +1053015,9 @@ stat.sd.360.cn
 stat.segitek.hu
 stat.simba.taobao.com
 stat.sputnik.ru
-stat.stars.ru #[WebBug]
+stat.stars.ru
 stat.super.cz
-stat.synergy-e.com #[Piwik.Analytics]
+stat.synergy-e.com
 stat.teleport.media
 stat.testme.cloud
 stat.tianya.cn
@@ -1053651,7 +1053589,7 @@ static.rtheyhadgone.org
 static.runconverge.com
 static.samyporn.com
 static.santaads.com
-static.scanscout.com #[Video.adpresentation]
+static.scanscout.com
 static.schrotundkorn.de
 static.scroll.com
 static.securedtouch.com
@@ -1053668,7 +1053606,7 @@ static.site24x7rum.com
 static.skimlinks.com
 static.smartadexchange.net
 static.smartadexchange.xyz
-static.smni.com # Santa Monica - popunders
+static.smni.com
 static.smoads.com
 static.smsac.net.edgesuite.net
 static.sojern.com
@@ -1054031,9 +1053969,8 @@ stats.badcode.be
 stats.badoostats.com
 stats.bannersnack.com
 stats.bbc.co.uk
-stats.bbc.co.uk #[may affect iPlayer app]
 stats.becu.org
-stats.berkman.harvard.edu #[Piwik.Analytics]
+stats.berkman.harvard.edu
 stats.big-boards.com
 stats.bitgravity.com
 stats.bizweb.vn
@@ -1054095,7 +1054032,6 @@ stats.epicurious.com
 stats.ero-advertising.com
 stats.esecured.net
 stats.esomniture.com
-stats.esomniture.com #[Tracking.Cookie]
 stats.etix.vn
 stats.examiner.com
 stats.externulls.com
@@ -1054142,7 +1054078,7 @@ stats.icdsoft.com
 stats.ign.com
 stats.ilsemedia.nl
 stats.img2go.com
-stats.immense.net #[Piwik.Analytics]
+stats.immense.net
 stats.in.th
 stats.independent.co.uk
 stats.indianpornempire.com
@@ -1054208,7 +1054144,7 @@ stats.ozwebsites.biz
 stats.pagefair.com
 stats.pandora.com
 stats.parstools.com
-stats.partypoker.com #[WebBug]
+stats.partypoker.com
 stats.paycounter.com
 stats.persgroep.be
 stats.persgroep.nl
@@ -1054221,7 +1054157,6 @@ stats.platinumbucks.com
 stats.playrix.com
 stats.poddtoppen.se
 stats.polldaddy.com
-stats.polldaddy.com #[stats.wordpress.com]
 stats.popcap.com
 stats.popscreen.com
 stats.popupmaker.com
@@ -1054317,7 +1054252,7 @@ stats.videoseyred.in
 stats.vidyome.com
 stats.vietnammoi.vn
 stats.viqeo.tv
-stats.virtuemart.net #[Piwik.Analytics]
+stats.virtuemart.net
 stats.visistat.com
 stats.vk-portal.net
 stats.vodlix.com
@@ -1054391,7 +1054326,7 @@ statscollector-1-north-america.agora.io
 statscollector-1.agora.io
 statscollector.sd-rtn.com
 statsdaemon.com
-statse.webtrendslive.com #[SDC Advanced Tracking Code]
+statse.webtrendslive.com
 statserv.net
 statsession.com
 statsf-tm.everesttech.net
@@ -1054712,7 +1054647,7 @@ stctruck.ru
 stcverify.com
 stcvhf.com
 stcware.com
-std.o.webmd.com #[Web Bug]
+std.o.webmd.com
 std1.hit.gemius.pl
 stdadultfriendfinder.com
 stdirection.com
@@ -1078264,7 +1078199,7 @@ t.bbtrack.net
 t.beanstalkdata.com
 t.bimvid.com
 t.blog.livedoor.jp
-t.blogreaderproject.com #[WebBug]
+t.blogreaderproject.com
 t.bmmetrix.com
 t.buyist.app
 t.c4tw.net
@@ -1078319,7 +1078254,7 @@ t.fileplaneta.com
 t.firstpromoter.com
 t.flix360.com
 t.flowtrck.uno
-t.flux.com #[WebBug]
+t.flux.com
 t.fluxmetric.website
 t.fluxtrck.site
 t.frtyg.com
@@ -1078417,7 +1078352,6 @@ t.sharethis.com
 t.signalayer.com
 t.signaletre.com
 t.signauxdeux.com
-t.signauxdeux.com # Another email opentracker from hubspot
 t.silvinst.com
 t.simply-hentai.com
 t.singular.net
@@ -1080984,7 +1080918,7 @@ tallwhiteboy.net
 tallwoman.org
 tally-education.com
 tally-ho-mother-fucker.tumblr.com
-tally.upsideout.com #[Piwik.Analytics]
+tally.upsideout.com
 tally.vistashopee.com
 tallycockhound.tumblr.com
 tallygovernance.com
@@ -1083644,7 +1083578,7 @@ tattooscrew.com
 tattooscum.webjump.com
 tattoosex.over-blog.com
 tattoosextreme.com
-tattooshaha.info # Facebook trojan
+tattooshaha.info
 tattooshop.us
 tattooshow01.free.fr
 tattoosinkedbodyart.tumblr.com
@@ -1084272,7 +1084206,7 @@ tc-oppozite.ru
 tc-premium.net
 tc-timber.com
 tc-westeresch.de
-tc.adlink.net #[WebBug]
+tc.adlink.net
 tc.ci123.com
 tc.fileplaneta.com
 tc.jacquieetmicheltv.net
@@ -1084285,7 +1084219,7 @@ tc.trackcheese.com
 tc.tradetracker.net
 tc.vbnmhjlp.com
 tc.weszxdrf.com
-tc.zionsbank.com #[zionsbank.tcliveus.com]
+tc.zionsbank.com
 tc.zxcvbnml.com
 tc3927.com
 tc456.cn
@@ -1095873,7 +1095807,6 @@ textad.xxxcupid.com
 textad.xxxmatch.com
 textadlinks.com
 textads.adultadworld.com
-textads.adultadworld.com #[AdEngage]
 textads.biz
 textads.madisonavenue.com
 textads.sexmoney.com
@@ -1096661,7 +1096594,6 @@ tgp-teen-movies.blogspot.com
 tgp.2ya.com
 tgp.89.com
 tgp.adultfriendfinder.com
-tgp.adultfriendfinder.com #[cams.com]
 tgp.adultmonster.net
 tgp.atw.hu
 tgp.babesnetwork.com
@@ -1101328,7 +1101260,7 @@ thedarktide.com
 thedarkweblinks.com
 thedataworld.com
 thedatelist.com
-thedatesafe.com # Facebook trojan
+thedatesafe.com
 thedatingadvisor.com
 thedatingblade.info
 thedatingblade.org
@@ -1118918,7 +1118850,7 @@ tomorrow.or.kr
 tomorrowcorporation.com
 tomorrowlandengineer.tumblr.com
 tomorrowlemonade.com
-tomorrownewstoday.com # I'm not sure what it does, but it seems to be associated with a phishing attempt on Facebook
+tomorrownewstoday.com
 tomorrowporn.com
 tomorrowsnobody.com
 tomorrowsworkforce.net
@@ -1125946,7 +1125878,7 @@ track.catalogs.com
 track.cedsdigital.it
 track.celtra.com
 track.chanret.com
-track.childrensalon.com #[Piwik.Analytics]
+track.childrensalon.com
 track.china.com
 track.clearsender.com
 track.clickbooth.com
@@ -1125997,7 +1125929,6 @@ track.gaconnector.com
 track.gammaplatform.com
 track.gaug.es
 track.gawker.com
-track.gawker.com #[WebBug]
 track.getgobot.com
 track.greta.io
 track.hily.com
@@ -1126006,7 +1125937,6 @@ track.hk01.com
 track.homestead.com
 track.hubrus.com
 track.hubspot.com
-track.hubspot.com #[WebBug]
 track.hujiang.com
 track.icheck.com.vn
 track.idtargeting.com
@@ -1126225,7 +1126155,7 @@ track.uppromote.com
 track.us.org
 track.vcdc.com
 track.veedio.it
-track.venatusmedia.com # tracking
+track.venatusmedia.com
 track.viewdeos.com
 track.vio.edu.vn
 track.visitorpath.com
@@ -1126591,7 +1126521,7 @@ tracking.carbonatixaudio.com
 tracking.carfax.com
 tracking.carsales.com.au
 tracking.cat898.com
-tracking.cdiscount.com #[WebBug]
+tracking.cdiscount.com
 tracking.centerfield.com
 tracking.cerdmann.com
 tracking.chacha.com
@@ -1133658,7 +1133588,6 @@ tribalento.club
 tribalfootball.fr
 tribalfury.org
 tribalfusion.com
-tribalfusion.com #[Tracking.Cookie]
 tribalfusion.speedera.net
 tribality.com
 triballo.net
@@ -1143067,7 +1142996,7 @@ twcczhu.com
 twcdental.com.sg
 twcenter.net
 twch.femina.ch
-twci.coremetrics.com #[Tracking.Cookie]
+twci.coremetrics.com
 twcimaxweb.112.2o7.net
 twclx.com
 twcmmk.com
@@ -1146689,9 +1146618,9 @@ udl20.weebly.com
 udlwwle.site
 udm.ia6.scorecardresearch.com
 udm.ia7.scorecardresearch.com
-udm.ia8.scorecardresearch.com #[Microsoft Mahjong]
+udm.ia8.scorecardresearch.com
 udm.ia9.scorecardresearch.com
-udm.ri1.scorecardresearch.com #[Microsoft Mahjong]
+udm.ri1.scorecardresearch.com
 udm.ri2.scorecardresearch.com
 udm.ri3.scorecardresearch.com
 udm.ri4.scorecardresearch.com
@@ -1146699,7 +1146628,7 @@ udm.ri5.scorecardresearch.com
 udm.ri6.scorecardresearch.com
 udm.ri7.scorecardresearch.com
 udm.ri8.scorecardresearch.com
-udm.ri9.scorecardresearch.com #[Microsoft Mahjong]
+udm.ri9.scorecardresearch.com
 udm.scorecardresearch.com
 udmis-ndm.ru
 udmserve.net
@@ -1150723,7 +1150652,6 @@ underthingsoff.tumblr.com
 undertier.mytechathome.com
 undertone.com
 undertonenetworks.com
-undertonenetworks.com #[zedo.com]
 undertow.club
 underunder.pro
 undervvclothinggooky.info
@@ -1153533,7 +1153461,7 @@ up.ch3m1stry.com
 up.frigo2000.it
 up.maschinen.ba
 up.nextfunup.com
-up.nytimes.com #[WebBug][About.com]
+up.nytimes.com
 up.play-analytics.com
 up.pplive.com
 up.qingdaonews.com
@@ -1156181,7 +1156109,7 @@ us-wf.taboola.com
 us-wllt-coinbse-extnsion.created.app
 us-xxx.com
 us-zoomweb.com
-us.2.cqcounter.com #[Wildcard DNS]
+us.2.cqcounter.com
 us.3032949206.workers.dev
 us.4kpornvideos.tv
 us.a1.yimg.com
@@ -1159607,7 +1159535,7 @@ v1.sellbuy.click
 v1.token2049.cyou
 v1.viayonetici.com
 v1.wphonelife.com
-v10.xmlsearch.miva.com #[Adware.Zeno]
+v10.xmlsearch.miva.com
 v102.erome.com
 v10c.events.data.microsoft.com
 v10horse.tumblr.com
@@ -1185837,7 +1185765,7 @@ wa-sexxxx.pages.dev
 wa-telegren.org
 wa-track.com
 wa.5.p2l.info
-wa.and.co.uk #[b.scorecardresearch.com]
+wa.and.co.uk
 wa.appsflyer.com
 wa.appsflyersdk.com
 wa.cfwaz.cam
@@ -1191307,7 +1191235,6 @@ web-starlets.com
 web-start-ledgrecom--edge.pages.dev
 web-start-trezzr.pages.dev
 web-stat.com
-web-stat.com #[Tracking.Cookie]
 web-station.ru
 web-stroenie.ru
 web-strt-com-ledgor.pages.dev
@@ -1191320,7 +1191247,6 @@ web-sushiswap-exchange.pages.dev
 web-sushiswap-v3.pages.dev
 web-sys.digital
 web-t.9gag.com
-web-t.9gag.com #[Piwik.Analytics]
 web-tech-netflex.vercel.app
 web-telegram.net
 web-telegram.ru
@@ -1191390,7 +1191316,7 @@ web.51.la
 web.51fishplace.com
 web.53.localytics.com
 web.900.la
-web.acumenpi.com #[AdvertPro]
+web.acumenpi.com
 web.adblade.com
 web.addition-whatsapp.com.cn
 web.adfn02u.top
@@ -1191481,7 +1191407,7 @@ web.tv2east.dk
 web.unltd.info
 web.uphold-idn.shop
 web.vaynera.one
-web.vindicosuite.com #[WebBug]
+web.vindicosuite.com
 web.volltrex.com
 web.vortex.data.microsoft.com
 web.w300.vhostgo.com
@@ -1192129,7 +1192055,6 @@ webbsolutionnode.pages.dev
 webbtestt.blogspot.com
 webbuckeye.weebly.com
 webbug.seatreport.com
-webbug.seatreport.com # web bugs
 webbunnys.com
 webby.co
 webby5.tumblr.com
@@ -1194548,7 +1194473,7 @@ webclickengine.com
 webclickengine.de
 webclickmanager.com
 webclient.keimoshi-kai.workers.dev
-webclients.net #[Webclients Ad Network]
+webclients.net
 webclot.org
 webcmasex.nl
 webcmsex.nl
@@ -1195986,7 +1195911,6 @@ webtrekk.net
 webtrends.randallpub.com
 webtrends.thisis.co.uk
 webtrendslive.com
-webtrendslive.com #[SmartSource Data Collector]
 webtrezo.wixstudio.com
 webtrezorsute.wixstudio.com
 webtrixhq.com
@@ -1212395,7 +1212319,7 @@ wt.bankmillennium.pl
 wt.bridgeinvestmarket.com
 wt.eroticmatch.com
 wt.lovfot.ru
-wt.o.nytimes.com #[WebBug]
+wt.o.nytimes.com
 wt.sexsearch.com
 wt.sexsearchcom.com
 wt.soundestlink.com
@@ -1212577,7 +1212501,7 @@ wtsapp-ai.com
 wtsapp-ai.net
 wtsbmtpmcsxvd.website
 wtsco.hk
-wtsdc.worldnow.com #[WebTrends]
+wtsdc.worldnow.com
 wtshkjtmmrvvi.online
 wtsp-groupo.pages.dev
 wtsp-groupp.pages.dev
@@ -1213864,7 +1213788,7 @@ www.121phonesex.co.uk
 www.123any.com
 www.123banners.com
 www.123cha.com
-www.123count.com #[Tracking.Cookie]
+www.123count.com
 www.123counter.superstats.com
 www.123go.com
 www.123kuma.com
@@ -1214213,7 +1214137,7 @@ www.3angelsvideo.com
 www.3animalsex.com
 www.3b6.i3vdaw.cfd
 www.3boyutludestek.com
-www.3bsoftware.com #[Spyware Protection Pro]
+www.3bsoftware.com
 www.3cloud.net
 www.3d-daughter-list.info
 www.3d-hentai.de
@@ -1215012,7 +1214936,7 @@ www.acx-pl.com
 www.acxxademicexpertized.info
 www.aczxx.com
 www.ad-center.com
-www.ad-groups.com #[Ban Man Pro Banner Code]
+www.ad-groups.com
 www.ad-net.co.uk
 www.ad-souk.com
 www.ad-up.com
@@ -1215115,7 +1215039,7 @@ www.adipics.com
 www.adistill.com
 www.adjmps.com
 www.adjug.com
-www.adlandpro.com #[Tracking.Cookie]
+www.adlandpro.com
 www.adlii.co.uk
 www.adloader.com
 www.adlock.in
@@ -1215125,7 +1215049,7 @@ www.admex.com
 www.admez.com
 www.admicro.vn
 www.admin.booking.com-complete-captcha.info
-www.adminder.com #[Tracking.Cookie]
+www.adminder.com
 www.adminform.xyz
 www.administracionesymandatos.com
 www.administracja.podatkina.com
@@ -1215141,7 +1215065,7 @@ www.adnigma.com
 www.adnxs.com
 www.adobecom.online
 www.adobee.com
-www.adobetag.com #[SiteCatalyst Link Tracking]
+www.adobetag.com
 www.adocean.pl
 www.adomeli.pro
 www.adop.asia
@@ -1215245,7 +1215169,7 @@ www.adultadbroker.com
 www.adultcash.com
 www.adultcommercial.net
 www.adultdatelink.com
-www.adultfriendfinder.com #[Troj/Small-AG][Adware-Adroar.dll]
+www.adultfriendfinder.com
 www.adultlinkexchange.com
 www.adultlinksco.com
 www.adupros.org
@@ -1215277,7 +1215201,7 @@ www.adview.cn
 www.advisccablenesses.info
 www.advisoryhandle.championrealtorsllc.com
 www.adw.ero-advertising.com
-www.adwarespy.com #[Symantec.AdwareSpy]
+www.adwarespy.com
 www.adwidecenter.com
 www.adworkmedia.com
 www.adworldmedia.com
@@ -1215312,7 +1215236,7 @@ www.aethero-current.com
 www.af-dbz.fit
 www.af-mark.jp
 www.afchang.com
-www.afcyhf.com #[WebBug]
+www.afcyhf.com
 www.afdsfq.com
 www.afectats.org
 www.afetyardim.net
@@ -1215737,7 +1215661,7 @@ www.allergycenter.info
 www.allfet.info
 www.allfiles.pl
 www.allgo.xyz
-www.allhqpics.com # Facebook trojan
+www.allhqpics.com
 www.alliance4media.com
 www.allianceforamericanquilts.com
 www.allianzmarket.biz
@@ -1216099,7 +1216023,7 @@ www.apkpeko.pekaostoreit.com
 www.aple.cc
 www.aplexbode.com
 www.aplsolutionsonline.com
-www.apmebf.com #[Tracking.Cookie]
+www.apmebf.com
 www.apmntclfntdy.com
 www.apmrtstyclopltod.com
 www.apmtflrecesmbt.com
@@ -1216128,7 +1216052,7 @@ www.applicationwiki.com
 www.appliedsemantics.com
 www.apply-for-sex.com
 www.appnexus.com
-www.apponic.com #[Win32/InstallCore.NR]
+www.apponic.com
 www.appreciativesend.utopivision.com
 www.appreesore.cyou
 www.apprehendvved.info
@@ -1216339,7 +1216263,7 @@ www.atamturk.com
 www.atar-edduu.infinityfree.me
 www.atasehirturizm.com
 www.atcofiles.com
-www.atdmt.com #[AveA Action Tag]
+www.atdmt.com
 www.atdnetwork.com
 www.atelier-mobilier.com
 www.atesdigital.com
@@ -1216541,7 +1216465,7 @@ www.awesomesiruiwang.com
 www.awetnosqlebob.digital
 www.awin.com
 www.awizowane.pl
-www.awltovhc.com #[WebBug]
+www.awltovhc.com
 www.aworkt.edgeeventz.com
 www.awrightelectrical.com
 www.awxgh.com
@@ -1216745,7 +1216669,7 @@ www.banyanleela.com
 www.baojiaocha.top
 www.baptiprede.cyou
 www.bapugeu.com
-www.bar.ry2002.02-ry014.snpr.hotmx.hair.zaam.net # In spam
+www.bar.ry2002.02-ry014.snpr.hotmx.hair.zaam.net
 www.bar3xo.top
 www.bar7on.lat
 www.bar7xo.cfd
@@ -1217325,7 +1217249,7 @@ www.bmark.yellowflyingbear.com
 www.bmaxf.utahlymphedemasolutions.com
 www.bmeanss.hildosbeans.com
 www.bmgjfu.shop
-www.bmmetrix.com #[WebBug][Tracking.Cookie]
+www.bmmetrix.com
 www.bmrneswk.com
 www.bmwtoluca.com
 www.bmxgrind.com
@@ -1218181,7 +1218105,7 @@ www.casinopokarpro.com
 www.casinopower.co.uk
 www.casinosohne5sekundenregel.com
 www.casinostarluck.net
-www.casinotropez.com #[Tracking.Cookie]
+www.casinotropez.com
 www.casketoruni.pro
 www.casolutionslork.com
 www.caspilo.site
@@ -1218486,7 +1218410,7 @@ www.chefsgiving.org
 www.chelbruntskeld.pro
 www.chelgrimtorvekbloost.pro
 www.chelgrimvondikst.pro
-www.chelick.net # Facebook trojan
+www.chelick.net
 www.chelskolvind.pro
 www.chenwangqiao.com
 www.cheroxit.sbs
@@ -1218743,7 +1218667,7 @@ www.clickrents.com
 www.clicksagent.com
 www.clicksgear.com
 www.clicksor.com
-www.clickspring.net #used by a spyware product called PurityScan
+www.clickspring.net
 www.clickstream.technology
 www.clicktale.com
 www.clicktale.net
@@ -1218985,7 +1218909,7 @@ www.commentatooorsfinless.business
 www.commentswhere.pandanetworking.com
 www.commercesystemssystem.org
 www.commerciauulising.info
-www.commission-junction.com #[Tracking.Cookie]
+www.commission-junction.com
 www.commissionempire.com
 www.commissionhero.com
 www.commitmentsactive.esplanadventure.com
@@ -1219214,7 +1219138,7 @@ www.coumaroureconttstructing.info
 www.councilofelrond.net
 www.counmmterreform.info
 www.counooterplot.info
-www.counter-gratis.com #[Tracking.Cookie]
+www.counter-gratis.com
 www.counter.bloke.com
 www.counter.superstats.com
 www.counter1.sextracker.be
@@ -1219302,7 +1219226,7 @@ www.cqqockneyismsomnibus.info
 www.cqqst.com
 www.cqyhl.com
 www.crabtreeshome.org
-www.crackserver.com #[StopBadware.Report]
+www.crackserver.com
 www.craftpumiceup.info
 www.craftsimplydiy.com
 www.crafttolume.com
@@ -1219719,7 +1219643,7 @@ www.data2.ero-advertising.com
 www.datacorexz.top
 www.datadive.movieshuffler.com
 www.datafloy.com
-www.dataforce.net #[Spamdexing]
+www.dataforce.net
 www.datahubcentral.site
 www.datalineqa.pro
 www.datanodehub.site
@@ -1221470,7 +1221394,7 @@ www.expandwithlorenq.digital
 www.expansil.pl
 www.expatabida.cyou
 www.expercciencingbabbitts.info
-www.experclick.com #[Tracking.Cookie]
+www.experclick.com
 www.experienceastrology.com
 www.expert-flow.online
 www.expert-tool.online
@@ -1221811,7 +1221735,7 @@ www.fhatfee.ero-advertising.com
 www.fhgfffdsf9.appspot.com
 www.fhjew623d1.cfd
 www.fhkalm.com
-www.fhserve.com #[OpenX]
+www.fhserve.com
 www.fhtmmeeting.com
 www.fhvipdns.com
 www.fiaallagreegaucie.business
@@ -1222589,7 +1222513,7 @@ www.ftfconstructionllc.com
 www.ftheo.uservicepro.com
 www.fthousandk.affakitchen.com
 www.ftjbx.com
-www.ftjcfx.com #[WebBug]
+www.ftjcfx.com
 www.ftpyazilim.com
 www.ftvjdf.com
 www.fubadie.com
@@ -1223237,7 +1223161,7 @@ www.goat.cx
 www.goatbettingtips.com
 www.goatse.bz
 www.goatse.ca
-www.goatse.cx # these can be found in this article
+www.goatse.cx
 www.goatse.ru
 www.goatsegirl.org
 www.goatstamina.pl
@@ -1224195,7 +1224119,7 @@ www.hubtraffic.com
 www.hucyqoy.pro
 www.hufent.digital
 www.huge-gay-cock.com
-www.hugedomains.com #[Parking Service]
+www.hugedomains.com
 www.hugepineapple.chosenjob.com
 www.hugeqtrack.ajmoskovitz.com
 www.hugesector.com
@@ -1224294,7 +1224218,7 @@ www.hypernova-mesh.com
 www.hyperstech.com
 www.hypertechz.com
 www.hypertext.news
-www.hypertracker.com #[Tracking.Cookie]
+www.hypertracker.com
 www.hypetrust.com
 www.hypeyyrcatabolisms.info
 www.hypnologiesshccucked.info
@@ -1224321,7 +1224245,7 @@ www.i-santander.com
 www.i-spy.net
 www.i-younet.ne.jp
 www.i.cdn.cnn.com
-www.i.matheranalytics.com #[WebBug]
+www.i.matheranalytics.com
 www.i3pay.com
 www.i3vdaw.cfd
 www.i7s86.doctorhey.com
@@ -1224417,7 +1224341,7 @@ www.ieldpl.work
 www.ieltscalculator.site
 www.iepelnazareno.com
 www.iesnare.co.uk
-www.iesnare.com # See http://www.codingthewheel.com/archives/online-gambling-privacy-iesnare
+www.iesnare.com
 www.ifhir.com
 www.ifie736724.sbs
 www.ifileyou.com
@@ -1224732,7 +1224656,7 @@ www.inselle.com
 www.inselrimac.cyou
 www.inshallah.site
 www.insideinternationalconsulting.com
-www.insightexpress.com #[Lavasoft.BannedSite]
+www.insightexpress.com
 www.inskinad.com
 www.insotraenl.xyz
 www.insoucianaaces.info
@@ -1224768,7 +1224692,7 @@ www.intamp.digital
 www.intechbulletin.com
 www.intechinsiderhub.com
 www.intela.com
-www.intelli-direct.com #[WebBug]
+www.intelli-direct.com
 www.intellisuggest.com
 www.intellitxt.com
 www.intellivisiongames.com
@@ -1224776,7 +1224700,7 @@ www.intemlabia.cyou
 www.intencc.com
 www.intensifiedhere.eliasmurray.com
 www.intensv.com
-www.interactivebrands.com #[SpyEraser]
+www.interactivebrands.com
 www.interactiveto.com
 www.interatomiiicchumped.info
 www.intercarry.yuktibuilder.com
@@ -1224978,7 +1224902,7 @@ www.itadygolab.store
 www.ital-stayhub8438.com
 www.italiadaily.info
 www.italianews.world
-www.itcompany.com #[Riskware/PUP]
+www.itcompany.com
 www.iterawhat.rt4hyundainj.com
 www.ithotelideal.com
 www.ithplu.fit
@@ -1226230,7 +1226154,7 @@ www.ldhcq.com
 www.ldkbx.com
 www.ldlonlinesale.co
 www.ldsparentcoach.org
-www.lduhtrp.net #[WebBug]
+www.lduhtrp.net
 www.ldv1a6wq8ihz0405q7lr0sg3mluxcjg76vecst5bkw5rke98fqvw.vercel.app
 www.ldvipb.shop
 www.ldvipj.shop
@@ -1226499,10 +1226423,10 @@ www.lightray-wanderer.com
 www.lightstylist.com
 www.lihrj.com
 www.lijit.com
-www.likeportal.com # Facebook trojan
-www.likespike.com # Facebook trojan
-www.likethis.mbosoft.com # Facebook trojan
-www.likethislist.biz # Facebook trojan
+www.likeportal.com
+www.likespike.com
+www.likethis.mbosoft.com
+www.likethislist.biz
 www.lilac-haven.com
 www.lilyinstripes.com
 www.lilykornik.shop
@@ -1226762,7 +1226686,7 @@ www.lolhello.com
 www.loliherranz.shop
 www.lolshock.com
 www.loltrain.com
-www.lomalindasda.org # Facebook trojan
+www.lomalindasda.org
 www.lombard-kolobrzeg.pl
 www.lomfbik.shop
 www.lomzynskie.pl
@@ -1227399,7 +1227323,7 @@ www.meshuwwggener.info
 www.mesophyllglossdded.business
 www.mesoup.info
 www.mesquitepoint.pro
-www.messagetag.com #[Email tracker]
+www.messagetag.com
 www.messi110.com
 www.meta.supportbluecasereview.sbs
 www.meta.supportbluerecoveraccount.sbs
@@ -1227416,7 +1227340,7 @@ www.metallic-venture.com
 www.metallica.tel
 www.metamaneger-auth297476.vercel.app
 www.metaptthysicians.info
-www.metareward.com # web bugs in spam
+www.metareward.com
 www.metavertising.com
 www.metegrumin.cyou
 www.meteorinsights.com
@@ -1227905,7 +1227829,7 @@ www.myhucadvantage.com
 www.myishop.co.uk
 www.myjollyrudder.com
 www.mylifeat.site
-www.mylike.co.uk # Facebook trojan
+www.mylike.co.uk
 www.mylioren.com
 www.mylivejasmin.org
 www.mylottoadserv.com
@@ -1229354,8 +1229278,8 @@ www.one.verify-captcha.run
 www.onejiska.site
 www.onelawyergroup.com
 www.onepage.click
-www.onesafe-software.com #[ScamFraudAlert.Antispyware]
-www.onestat.com #[Tracking.Cookie]
+www.onesafe-software.com
+www.onestat.com
 www.onestatfree.com
 www.onestinghel.com
 www.onet-konto-verify.ct.ws
@@ -1229543,7 +1229467,7 @@ www.organogold.com
 www.orgmessag.yarahman.art
 www.orico-spark.com
 www.oriflammecatmincct.life
-www.originalicons.com # installs IE extension
+www.originalicons.com
 www.originsnoise.riseuppathway.com
 www.orikka.shop
 www.orimx-hubs.com
@@ -1230055,7 +1229979,7 @@ www.peachpom.com
 www.peachtcopy.maisonbachour.com
 www.peachy18.com
 www.peachysailwv.pro
-www.peakclick.com #[AdWare.SideSearch.g][FindFmToolbar]
+www.peakclick.com
 www.peakdump.top
 www.peakeon-spark.com
 www.peakgrup.net
@@ -1231425,7 +1231349,7 @@ www.profitstrategy.blog
 www.profitstrategy.ink
 www.profitzone.com
 www.profitzoneplx.top
-www.proflashdata.com # Facebook trojan
+www.proflashdata.com
 www.proflexen.pl
 www.profolan.pl
 www.profounddrop.yourlocalfinancialadvice.com
@@ -1231755,7 +1231679,7 @@ www.qjedv.com
 www.qklcb.com
 www.qklxm.com
 www.qknnun.uk
-www.qksrv.net #[Tracking.Cookie]
+www.qksrv.net
 www.qksz.net
 www.qkwwkj.com
 www.qlchs.com
@@ -1231829,7 +1231753,7 @@ www.quantivexmarketpro.com
 www.quantologics.com
 www.quantorivaqax.pro
 www.quantorixaqa.xyz
-www.quantserve.com #: Ad Tracking, JavaScript, etc.
+www.quantserve.com
 www.quantum-flex.com
 www.quantum-fundamentals.com
 www.quantum-moor.com
@@ -1232134,7 +1232058,7 @@ www.reaarrive.xyz
 www.reachtaxi.com
 www.reactionarywakannnda.info
 www.reactionsshallot.view-storybook.com
-www.readnotify.com #[Email Tracker]
+www.readnotify.com
 www.readyviews.com
 www.realbrokerreviiews.com
 www.realclick.vn
@@ -1233271,7 +1233195,7 @@ www.sebxdg.com
 www.secondplurals.com
 www.secopye.pro
 www.secret-ember.com
-www.secretbehindporn.com #[ScamFraudAlert.Pharmacy]
+www.secretbehindporn.com
 www.secretwish.pl
 www.sectioncome.workinthenorth.com
 www.secupg.pics
@@ -1233580,7 +1233504,7 @@ www.shine-brake.com
 www.shine-flex.com
 www.shine-glade.com
 www.shine-vale.com
-www.shinilchurch.net # domain was hacked and had a trojan installed
+www.shinilchurch.net
 www.shining-shares.com
 www.shiny-bonds.com
 www.shiny-equity.com
@@ -1234273,7 +1234197,7 @@ www.specialstat.com
 www.specialva.pics
 www.specificclick.com
 www.specificmedia.com
-www.specificpop.com #[Tracking.Cookie]
+www.specificpop.com
 www.specificsname.lucascozby.com
 www.specilized.com
 www.specimenssteel.prevolt.com
@@ -1235154,7 +1235078,7 @@ www.tadita-firajo.info
 www.tadve.sendmanagement.com
 www.taeshighklasskollection.com
 www.taffr.com
-www.tag4arm.com #[Piwik.Analytics]
+www.tag4arm.com
 www.tagesbericht.info
 www.tagesschau.digital
 www.tagesschau.run
@@ -1235251,7 +1235175,7 @@ www.tatilimviptravel.com
 www.tatlikurye.com
 www.tatry-rynektra.com
 www.tattnexa.tattoo
-www.tattooshaha.info # Facebook trojan
+www.tattooshaha.info
 www.tatuum-boutique.top
 www.tatuum-pl.top
 www.tatuum-sale.top
@@ -1235512,7 +1235436,7 @@ www.theconsultants.website
 www.thedailybrief.top
 www.thedailybriton.com
 www.thedailycoffee.site
-www.thedatesafe.com # Facebook trojan
+www.thedatesafe.com
 www.thedatingconference.com
 www.thediscov.digital
 www.thedistastefuldad.com
@@ -1235907,7 +1235831,7 @@ www.tpfjdvpp.top
 www.tpmedia.online
 www.tpvite.org
 www.tqbfb.com
-www.tqlkg.com #[WebBug]
+www.tqlkg.com
 www.tr-dailydeals.top
 www.tr100.net
 www.tr29.net
@@ -1235964,7 +1235888,7 @@ www.trafficads.com
 www.trafficbeamer.com
 www.trafficg.com
 www.traffichaus.com
-www.trafficmagnet.net # web bugs in spam
+www.trafficmagnet.net
 www.trafficnetworkads24.com
 www.trafficpace.com
 www.trafficresults.com
@@ -1236605,7 +1236529,7 @@ www.upgguide.online
 www.upgradebasic.com
 www.upgradechr.awabikeengine.com
 www.upheapingamygdulesss.info
-www.upi6.pillsstore-c.com # Facebook trojan
+www.upi6.pillsstore-c.com
 www.upjerk.com
 www.upjpause.investingnewsgulf.com
 www.uponthejourney.com
@@ -1236680,7 +1236604,7 @@ www.ustyleb.space
 www.usunwirusa.pl
 www.uswiadomieni.pl
 www.utahlymphedemasolutions.com
-www.utarget.co.uk #[utarget Ad code]
+www.utarget.co.uk
 www.uthzoticawesome.digital
 www.utopia-privacy.com
 www.utopivision.com
@@ -1237298,7 +1237222,7 @@ www.visit.mo6enj.cfd
 www.visit.sk4bum.casa
 www.visit.st5nru.casa
 www.visit.t4erna.sbs
-www.visitor-track.com #[WebBug]
+www.visitor-track.com
 www.visitortracklog.com
 www.visospect.fair-2sale.com
 www.vistlend.pro
@@ -1238872,7 +1238796,7 @@ www.zealous-asset.com
 www.zebotya.pro
 www.zebstores.com
 www.zebywybielanie.c.pl
-www.zedo.com #[Adware.RaxSearch]
+www.zedo.com
 www.zee.cws.conviva.com
 www.zeejee.tech
 www.zeemlight.myshoplaza.com
@@ -1239179,7 +1239103,7 @@ www.zzzzzzzkplpllllpppllpppl.com
 www1-freealltelringtones.blogspot.com
 www1-freemotorolaringtones.blogspot.com
 www1-van-city-signon.com
-www1.addfreestats.com #[Tracking.Cookie]
+www1.addfreestats.com
 www1.amigo2.ne.jp
 www1.bannerspace.com
 www1.belboon.de
@@ -1239189,7 +1239113,7 @@ www1.gamercompete.com
 www1.gameslord.com
 www1.getsecapp.com
 www1.inputecho.co
-www1.iwon.com #[ADW_IWON.B]
+www1.iwon.com
 www1.mpnrs.com
 www1.multipops.com
 www1.online
@@ -1239233,7 +1239157,7 @@ www17.moba8.net
 www18.a8.net
 www18.glam.com
 www18.moba8.net
-www18.officedepot.com #[WebBug.eluminate]
+www18.officedepot.com
 www180.myway.com
 www19.a8.net
 www19.moba8.net
@@ -1239348,7 +1239272,7 @@ www3.doubleclick.com
 www3.doubleclick.net
 www3.game-advertising-online.com
 www3.haberturk.com
-www3.macys.com #[WebBug.eluminate]
+www3.macys.com
 www3.nationalgeographic.com
 www3.pokerroom.com
 www3.smartadserver.com
@@ -1241134,7 +1241058,7 @@ x.grosnichons.free.fr
 x.hemonx.com
 x.iasrv.com
 x.ici.free.fr
-x.imwx.com #[content.pulse360.com]
+x.imwx.com
 x.infzm.com
 x.intense.free.fr
 x.interia.pl
@@ -1242659,9 +1242583,9 @@ xbritney.com
 xbronzedbrunettex.tumblr.com
 xbrut.com
 xbrvpsrrklbya.site
-xbs.mtree.com #[Troj/NSUpdate-A]
-xbs.pao.mtree.com #[TROJ_DYFUCA.X]
-xbs.sea.mtree.com #[MoneyTree Dialer]
+xbs.mtree.com
+xbs.pao.mtree.com
+xbs.sea.mtree.com
 xbsnsisymkjxc.site
 xbstkhvz.shop
 xbt-06-bumex.com
@@ -1254935,7 +1254859,7 @@ xvsexmovz.com
 xvsextube.com
 xvtcqski.firebaseapp.com
 xvtcqski.web.app
-xvtelink.com # ads with redirects
+xvtelink.com
 xvuaguwvreldr.space
 xvubvlxeyfmjn.store
 xvv1deos.com
@@ -1267806,7 +1267730,7 @@ ybigh.com
 ybinst0.ec.yimg.com
 ybinst1.ec.yimg.com
 ybinst2.ec.yimg.com
-ybinst3.ec.yimg.com #[Bing.WebBug]
+ybinst3.ec.yimg.com
 ybinst4.ec.yimg.com
 ybinst5.ec.yimg.com
 ybinst6.ec.yimg.com
@@ -1278646,7 +1278570,6 @@ zediah.ps
 zedmunkpdtjkf.website
 zednem76.tumblr.com
 zedo.com
-zedo.com #[WebBug]
 zedom.net
 zedplays.com
 zedporn.com
@@ -1280197,7 +1280120,6 @@ zhimi88.com
 zhiong.net
 zhirnyezhopy.blogspot.com
 zhirok.com
-zhirok.com #[Spamdexing]
 zhiseong.com
 zhitarevorbiki.blogspot.com
 zhivaia-volna-casino.ru
